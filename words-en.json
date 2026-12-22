@@ -5774,5 +5774,3285 @@
   "ex": "I can't tell the twins apart.",
   "exde": "Ich kann die Zwillinge nicht auseinanderhalten.",
   "form": "tell the twins apart"
+ },
+ {
+  "en": "to act out",
+  "de": "nachspielen, ausleben",
+  "cat": "phrasal-verbs",
+  "ex": "The children acted out the story.",
+  "exde": "Die Kinder spielten die Geschichte nach.",
+  "form": "acted out"
+ },
+ {
+  "en": "to act up",
+  "de": "Ärger machen, zicken",
+  "cat": "phrasal-verbs",
+  "ex": "My knee is acting up again.",
+  "exde": "Mein Knie macht wieder Probleme.",
+  "form": "acting up"
+ },
+ {
+  "en": "to add on",
+  "de": "hinzufügen",
+  "cat": "phrasal-verbs",
+  "ex": "They added on a service charge.",
+  "exde": "Sie schlugen eine Servicegebühr drauf.",
+  "form": "added on"
+ },
+ {
+  "en": "to aim for",
+  "de": "anstreben",
+  "cat": "phrasal-verbs",
+  "ex": "We aim for perfection.",
+  "exde": "Wir streben nach Perfektion.",
+  "form": "aim for"
+ },
+ {
+  "en": "to ask after",
+  "de": "sich erkundigen nach",
+  "cat": "phrasal-verbs",
+  "ex": "She asked after your mother.",
+  "exde": "Sie erkundigte sich nach deiner Mutter.",
+  "form": "asked after"
+ },
+ {
+  "en": "to auction off",
+  "de": "versteigern",
+  "cat": "phrasal-verbs",
+  "ex": "They auctioned off the old paintings.",
+  "exde": "Sie versteigerten die alten Gemälde.",
+  "form": "auctioned off"
+ },
+ {
+  "en": "to average out",
+  "de": "sich ausgleichen",
+  "cat": "phrasal-verbs",
+  "ex": "It averages out at ten hours a week.",
+  "exde": "Im Schnitt sind es zehn Stunden pro Woche.",
+  "form": "averages out"
+ },
+ {
+  "en": "to back away",
+  "de": "zurückweichen",
+  "cat": "phrasal-verbs",
+  "ex": "She backed away from the dog.",
+  "exde": "Sie wich vor dem Hund zurück.",
+  "form": "backed away"
+ },
+ {
+  "en": "to back off",
+  "de": "sich zurückziehen",
+  "cat": "phrasal-verbs",
+  "ex": "Back off, I need space.",
+  "exde": "Geh weg, ich brauche Platz.",
+  "form": "Back off"
+ },
+ {
+  "en": "to bank on",
+  "de": "sich verlassen auf",
+  "cat": "phrasal-verbs",
+  "ex": "Don't bank on the weather.",
+  "exde": "Verlass dich nicht auf das Wetter.",
+  "form": "bank on"
+ },
+ {
+  "en": "to bear out",
+  "de": "bestätigen",
+  "cat": "phrasal-verbs",
+  "ex": "The facts bear out his story.",
+  "exde": "Die Fakten bestätigen seine Geschichte.",
+  "form": "bear out"
+ },
+ {
+  "en": "to bear up",
+  "de": "durchhalten",
+  "cat": "phrasal-verbs",
+  "ex": "How is she bearing up?",
+  "exde": "Wie hält sie sich?",
+  "form": "bearing up"
+ },
+ {
+  "en": "to beaver away",
+  "de": "schuften",
+  "cat": "phrasal-verbs",
+  "ex": "He beavered away all night.",
+  "exde": "Er schuftete die ganze Nacht.",
+  "form": "beavered away"
+ },
+ {
+  "en": "to beef up",
+  "de": "verstärken",
+  "cat": "phrasal-verbs",
+  "ex": "They beefed up security.",
+  "exde": "Sie verstärkten die Sicherheitsmaßnahmen.",
+  "form": "beefed up"
+ },
+ {
+  "en": "to block out",
+  "de": "ausblenden",
+  "cat": "phrasal-verbs",
+  "ex": "I can't block out the noise.",
+  "exde": "Ich kann den Lärm nicht ausblenden.",
+  "form": "block out"
+ },
+ {
+  "en": "to blow away",
+  "de": "umhauen",
+  "cat": "phrasal-verbs",
+  "ex": "The performance blew away the audience.",
+  "exde": "Die Vorstellung haute das Publikum um.",
+  "form": "blew away"
+ },
+ {
+  "en": "to blow out",
+  "de": "ausblasen",
+  "cat": "phrasal-verbs",
+  "ex": "She blew out the candles.",
+  "exde": "Sie blies die Kerzen aus.",
+  "form": "blew out"
+ },
+ {
+  "en": "to blurt out",
+  "de": "herausplatzen",
+  "cat": "phrasal-verbs",
+  "ex": "He blurted out the secret.",
+  "exde": "Er platzte mit dem Geheimnis heraus.",
+  "form": "blurted out"
+ },
+ {
+  "en": "to bone up on",
+  "de": "pauken",
+  "cat": "phrasal-verbs",
+  "ex": "I boned up on the rules.",
+  "exde": "Ich habe die Regeln gepaukt.",
+  "form": "boned up on"
+ },
+ {
+  "en": "to book in",
+  "de": "einchecken",
+  "cat": "phrasal-verbs",
+  "ex": "We booked in at the hotel.",
+  "exde": "Wir checkten im Hotel ein.",
+  "form": "booked in"
+ },
+ {
+  "en": "to boot up",
+  "de": "hochfahren",
+  "cat": "phrasal-verbs",
+  "ex": "Wait while the computer boots up.",
+  "exde": "Warte, bis der Computer hochfährt.",
+  "form": "boots up"
+ },
+ {
+  "en": "to border on",
+  "de": "grenzen an",
+  "cat": "phrasal-verbs",
+  "ex": "His behaviour borders on rudeness.",
+  "exde": "Sein Verhalten grenzt an Unhöflichkeit.",
+  "form": "borders on"
+ },
+ {
+  "en": "to bottom out",
+  "de": "den Tiefpunkt erreichen",
+  "cat": "phrasal-verbs",
+  "ex": "The market has bottomed out.",
+  "exde": "Der Markt hat den Tiefpunkt erreicht.",
+  "form": "bottomed out"
+ },
+ {
+  "en": "to bounce back",
+  "de": "sich erholen",
+  "cat": "phrasal-verbs",
+  "ex": "The economy bounced back quickly.",
+  "exde": "Die Wirtschaft erholte sich schnell.",
+  "form": "bounced back"
+ },
+ {
+  "en": "to bow out",
+  "de": "abtreten",
+  "cat": "phrasal-verbs",
+  "ex": "He bowed out after ten years.",
+  "exde": "Er trat nach zehn Jahren ab.",
+  "form": "bowed out"
+ },
+ {
+  "en": "to bowl over",
+  "de": "umhauen, überwältigen",
+  "cat": "phrasal-verbs",
+  "ex": "We were bowled over by her kindness.",
+  "exde": "Ihre Freundlichkeit hat uns überwältigt.",
+  "form": "bowled over"
+ },
+ {
+  "en": "to break away",
+  "de": "sich lösen",
+  "cat": "phrasal-verbs",
+  "ex": "The group broke away from the party.",
+  "exde": "Die Gruppe spaltete sich von der Partei ab.",
+  "form": "broke away"
+ },
+ {
+  "en": "to break off",
+  "de": "abbrechen",
+  "cat": "phrasal-verbs",
+  "ex": "He broke off the engagement.",
+  "exde": "Er löste die Verlobung auf.",
+  "form": "broke off"
+ },
+ {
+  "en": "to brighten up",
+  "de": "sich aufhellen",
+  "cat": "phrasal-verbs",
+  "ex": "The weather brightened up.",
+  "exde": "Das Wetter hellte sich auf.",
+  "form": "brightened up"
+ },
+ {
+  "en": "to bring along",
+  "de": "mitbringen",
+  "cat": "phrasal-verbs",
+  "ex": "Bring along a friend.",
+  "exde": "Bring einen Freund mit.",
+  "form": "Bring along"
+ },
+ {
+  "en": "to bring in",
+  "de": "einbringen",
+  "cat": "phrasal-verbs",
+  "ex": "The new shop brings in good money.",
+  "exde": "Der neue Laden bringt gutes Geld ein.",
+  "form": "brings in"
+ },
+ {
+  "en": "to bring on",
+  "de": "auslösen",
+  "cat": "phrasal-verbs",
+  "ex": "Stress can bring on a headache.",
+  "exde": "Stress kann Kopfschmerzen auslösen.",
+  "form": "bring on"
+ },
+ {
+  "en": "to bring out",
+  "de": "herausbringen",
+  "cat": "phrasal-verbs",
+  "ex": "The band brought out a new album.",
+  "exde": "Die Band brachte ein neues Album heraus.",
+  "form": "brought out"
+ },
+ {
+  "en": "to bring round",
+  "de": "umstimmen",
+  "cat": "phrasal-verbs",
+  "ex": "She managed to bring round her parents.",
+  "exde": "Sie schaffte es, ihre Eltern umzustimmen.",
+  "form": "bring round"
+ },
+ {
+  "en": "to bring together",
+  "de": "zusammenbringen",
+  "cat": "phrasal-verbs",
+  "ex": "The event brings together artists.",
+  "exde": "Die Veranstaltung bringt Künstler zusammen.",
+  "form": "brings together"
+ },
+ {
+  "en": "to brush aside",
+  "de": "abtun",
+  "cat": "phrasal-verbs",
+  "ex": "He brushed aside my concerns.",
+  "exde": "Er tat meine Bedenken ab.",
+  "form": "brushed aside"
+ },
+ {
+  "en": "to brush off",
+  "de": "abwimmeln",
+  "cat": "phrasal-verbs",
+  "ex": "She brushed off the question.",
+  "exde": "Sie wimmelte die Frage ab.",
+  "form": "brushed off"
+ },
+ {
+  "en": "to buckle down",
+  "de": "sich ranhalten",
+  "cat": "phrasal-verbs",
+  "ex": "It's time to buckle down.",
+  "exde": "Es wird Zeit, sich anzustrengen.",
+  "form": "buckle down"
+ },
+ {
+  "en": "to bundle up",
+  "de": "sich warm einpacken",
+  "cat": "phrasal-verbs",
+  "ex": "Bundle up, it's freezing.",
+  "exde": "Zieh dich warm an, es ist eiskalt.",
+  "form": "Bundle up"
+ },
+ {
+  "en": "to burn out",
+  "de": "ausbrennen",
+  "cat": "phrasal-verbs",
+  "ex": "He burned out after years of overwork.",
+  "exde": "Er brannte nach Jahren der Überarbeitung aus.",
+  "form": "burned out"
+ },
+ {
+  "en": "to burst in",
+  "de": "hereinplatzen",
+  "cat": "phrasal-verbs",
+  "ex": "She burst in without knocking.",
+  "exde": "Sie platzte ohne Anklopfen herein.",
+  "form": "burst in"
+ },
+ {
+  "en": "to burst out",
+  "de": "ausbrechen in",
+  "cat": "phrasal-verbs",
+  "ex": "They burst out laughing.",
+  "exde": "Sie brachen in Gelächter aus.",
+  "form": "burst out"
+ },
+ {
+  "en": "to butter up",
+  "de": "schmeicheln",
+  "cat": "phrasal-verbs",
+  "ex": "He's trying to butter up the boss.",
+  "exde": "Er versucht, sich beim Chef einzuschmeicheln.",
+  "form": "butter up"
+ },
+ {
+  "en": "to buzz off",
+  "de": "abhauen",
+  "cat": "phrasal-verbs",
+  "ex": "Buzz off, I'm busy!",
+  "exde": "Hau ab, ich habe zu tun!",
+  "form": "Buzz off"
+ },
+ {
+  "en": "to call in",
+  "de": "hinzuziehen",
+  "cat": "phrasal-verbs",
+  "ex": "They called in an expert.",
+  "exde": "Sie zogen einen Experten hinzu.",
+  "form": "called in"
+ },
+ {
+  "en": "to cap off",
+  "de": "abrunden",
+  "cat": "phrasal-verbs",
+  "ex": "The fireworks capped off the evening.",
+  "exde": "Das Feuerwerk rundete den Abend ab.",
+  "form": "capped off"
+ },
+ {
+  "en": "to carve out",
+  "de": "sich erarbeiten",
+  "cat": "phrasal-verbs",
+  "ex": "She carved out a career in law.",
+  "exde": "Sie baute sich eine Karriere im Recht auf.",
+  "form": "carved out"
+ },
+ {
+  "en": "to cash out",
+  "de": "auszahlen lassen",
+  "cat": "phrasal-verbs",
+  "ex": "He cashed out his shares.",
+  "exde": "Er ließ sich seine Aktien auszahlen.",
+  "form": "cashed out"
+ },
+ {
+  "en": "to cast aside",
+  "de": "beiseiteschieben",
+  "cat": "phrasal-verbs",
+  "ex": "He cast aside all doubts.",
+  "exde": "Er schob alle Zweifel beiseite.",
+  "form": "cast aside"
+ },
+ {
+  "en": "to catch out",
+  "de": "ertappen",
+  "cat": "phrasal-verbs",
+  "ex": "He was caught out by the question.",
+  "exde": "Die Frage erwischte ihn kalt.",
+  "form": "caught out"
+ },
+ {
+  "en": "to cave in",
+  "de": "einstürzen, nachgeben",
+  "cat": "phrasal-verbs",
+  "ex": "The roof caved in.",
+  "exde": "Das Dach stürzte ein.",
+  "form": "caved in"
+ },
+ {
+  "en": "to chase up",
+  "de": "nachhaken",
+  "cat": "phrasal-verbs",
+  "ex": "I'll chase up the order.",
+  "exde": "Ich hake wegen der Bestellung nach.",
+  "form": "chase up"
+ },
+ {
+  "en": "to chat up",
+  "de": "anquatschen",
+  "cat": "phrasal-verbs",
+  "ex": "He tried to chat up the waitress.",
+  "exde": "Er versuchte, die Kellnerin anzuquatschen.",
+  "form": "chat up"
+ },
+ {
+  "en": "to cheer on",
+  "de": "anfeuern",
+  "cat": "phrasal-verbs",
+  "ex": "Fans cheered on the team.",
+  "exde": "Fans feuerten die Mannschaft an.",
+  "form": "cheered on"
+ },
+ {
+  "en": "to chill out",
+  "de": "entspannen",
+  "cat": "phrasal-verbs",
+  "ex": "Let's just chill out tonight.",
+  "exde": "Lass uns heute Abend einfach chillen.",
+  "form": "chill out"
+ },
+ {
+  "en": "to choke back",
+  "de": "unterdrücken",
+  "cat": "phrasal-verbs",
+  "ex": "She choked back tears.",
+  "exde": "Sie unterdrückte die Tränen.",
+  "form": "choked back"
+ },
+ {
+  "en": "to churn out",
+  "de": "am Fließband produzieren",
+  "cat": "phrasal-verbs",
+  "ex": "The factory churns out toys.",
+  "exde": "Die Fabrik spuckt Spielzeug aus.",
+  "form": "churns out"
+ },
+ {
+  "en": "to clean out",
+  "de": "ausräumen",
+  "cat": "phrasal-verbs",
+  "ex": "We cleaned out the garage.",
+  "exde": "Wir haben die Garage ausgeräumt.",
+  "form": "cleaned out"
+ },
+ {
+  "en": "to clear out",
+  "de": "ausräumen, abhauen",
+  "cat": "phrasal-verbs",
+  "ex": "Clear out your desk by Friday.",
+  "exde": "Räumen Sie Ihren Schreibtisch bis Freitag aus.",
+  "form": "Clear out"
+ },
+ {
+  "en": "to clock in",
+  "de": "einstempeln",
+  "cat": "phrasal-verbs",
+  "ex": "I clock in at eight.",
+  "exde": "Ich stempele um acht ein.",
+  "form": "clock in"
+ },
+ {
+  "en": "to clock off",
+  "de": "ausstempeln",
+  "cat": "phrasal-verbs",
+  "ex": "She clocked off early.",
+  "exde": "Sie stempelte früh aus.",
+  "form": "clocked off"
+ },
+ {
+  "en": "to close in",
+  "de": "näher rücken",
+  "cat": "phrasal-verbs",
+  "ex": "Night was closing in.",
+  "exde": "Die Nacht brach herein.",
+  "form": "closing in"
+ },
+ {
+  "en": "to cloud over",
+  "de": "sich bewölken",
+  "cat": "phrasal-verbs",
+  "ex": "The sky clouded over.",
+  "exde": "Der Himmel bewölkte sich.",
+  "form": "clouded over"
+ },
+ {
+  "en": "to club together",
+  "de": "zusammenlegen",
+  "cat": "phrasal-verbs",
+  "ex": "We clubbed together to buy a gift.",
+  "exde": "Wir legten zusammen, um ein Geschenk zu kaufen.",
+  "form": "clubbed together"
+ },
+ {
+  "en": "to cobble together",
+  "de": "zusammenschustern",
+  "cat": "phrasal-verbs",
+  "ex": "He cobbled together a meal.",
+  "exde": "Er schusterte ein Essen zusammen.",
+  "form": "cobbled together"
+ },
+ {
+  "en": "to come about",
+  "de": "geschehen",
+  "cat": "phrasal-verbs",
+  "ex": "How did this come about?",
+  "exde": "Wie ist es dazu gekommen?",
+  "form": "come about"
+ },
+ {
+  "en": "to come off",
+  "de": "klappen",
+  "cat": "phrasal-verbs",
+  "ex": "The plan didn't come off.",
+  "exde": "Der Plan ging nicht auf.",
+  "form": "come off"
+ },
+ {
+  "en": "to come out with",
+  "de": "herausrücken mit",
+  "cat": "phrasal-verbs",
+  "ex": "She came out with a strange remark.",
+  "exde": "Sie kam mit einer seltsamen Bemerkung heraus.",
+  "form": "came out with"
+ },
+ {
+  "en": "to come under",
+  "de": "geraten unter",
+  "cat": "phrasal-verbs",
+  "ex": "The company came under pressure.",
+  "exde": "Die Firma geriet unter Druck.",
+  "form": "came under"
+ },
+ {
+  "en": "to come up against",
+  "de": "stoßen auf",
+  "cat": "phrasal-verbs",
+  "ex": "We came up against a problem.",
+  "exde": "Wir stießen auf ein Problem.",
+  "form": "came up against"
+ },
+ {
+  "en": "to conjure up",
+  "de": "heraufbeschwören",
+  "cat": "phrasal-verbs",
+  "ex": "The smell conjured up memories.",
+  "exde": "Der Geruch rief Erinnerungen wach.",
+  "form": "conjured up"
+ },
+ {
+  "en": "to cook up",
+  "de": "aushecken",
+  "cat": "phrasal-verbs",
+  "ex": "They cooked up a plan.",
+  "exde": "Sie heckten einen Plan aus.",
+  "form": "cooked up"
+ },
+ {
+  "en": "to cool off",
+  "de": "sich abkühlen",
+  "cat": "phrasal-verbs",
+  "ex": "We swam to cool off.",
+  "exde": "Wir schwammen, um uns abzukühlen.",
+  "form": "cool off"
+ },
+ {
+  "en": "to cop out",
+  "de": "kneifen",
+  "cat": "phrasal-verbs",
+  "ex": "Don't cop out now.",
+  "exde": "Kneif jetzt nicht.",
+  "form": "cop out"
+ },
+ {
+  "en": "to copy down",
+  "de": "abschreiben",
+  "cat": "phrasal-verbs",
+  "ex": "Copy down the address.",
+  "exde": "Schreib die Adresse ab.",
+  "form": "Copy down"
+ },
+ {
+  "en": "to cordon off",
+  "de": "absperren",
+  "cat": "phrasal-verbs",
+  "ex": "Police cordoned off the street.",
+  "exde": "Die Polizei sperrte die Straße ab.",
+  "form": "cordoned off"
+ },
+ {
+  "en": "to cough up",
+  "de": "blechen",
+  "cat": "phrasal-verbs",
+  "ex": "He had to cough up £50.",
+  "exde": "Er musste 50 Pfund berappen.",
+  "form": "cough up"
+ },
+ {
+  "en": "to cover up",
+  "de": "vertuschen",
+  "cat": "phrasal-verbs",
+  "ex": "They tried to cover up the mistake.",
+  "exde": "Sie versuchten, den Fehler zu vertuschen.",
+  "form": "cover up"
+ },
+ {
+  "en": "to crack on",
+  "de": "weitermachen",
+  "cat": "phrasal-verbs",
+  "ex": "Let's crack on with the work.",
+  "exde": "Machen wir mit der Arbeit weiter.",
+  "form": "crack on"
+ },
+ {
+  "en": "to cram in",
+  "de": "hineinstopfen",
+  "cat": "phrasal-verbs",
+  "ex": "We crammed in ten people.",
+  "exde": "Wir quetschten zehn Leute hinein.",
+  "form": "crammed in"
+ },
+ {
+  "en": "to crash out",
+  "de": "einschlafen",
+  "cat": "phrasal-verbs",
+  "ex": "I crashed out on the sofa.",
+  "exde": "Ich bin auf dem Sofa eingepennt.",
+  "form": "crashed out"
+ },
+ {
+  "en": "to cream off",
+  "de": "abschöpfen",
+  "cat": "phrasal-verbs",
+  "ex": "They cream off the best students.",
+  "exde": "Sie schöpfen die besten Schüler ab.",
+  "form": "cream off"
+ },
+ {
+  "en": "to cross off",
+  "de": "abhaken",
+  "cat": "phrasal-verbs",
+  "ex": "I crossed off the first task.",
+  "exde": "Ich habe die erste Aufgabe abgehakt.",
+  "form": "crossed off"
+ },
+ {
+  "en": "to cry out",
+  "de": "aufschreien",
+  "cat": "phrasal-verbs",
+  "ex": "She cried out in pain.",
+  "exde": "Sie schrie vor Schmerz auf.",
+  "form": "cried out"
+ },
+ {
+  "en": "to curl up",
+  "de": "sich zusammenrollen",
+  "cat": "phrasal-verbs",
+  "ex": "The cat curled up on my lap.",
+  "exde": "Die Katze rollte sich auf meinem Schoß zusammen.",
+  "form": "curled up"
+ },
+ {
+  "en": "to cut across",
+  "de": "abkürzen, durchqueren",
+  "cat": "phrasal-verbs",
+  "ex": "We cut across the field.",
+  "exde": "Wir kürzten über das Feld ab.",
+  "form": "cut across"
+ },
+ {
+  "en": "to dash off",
+  "de": "hinwerfen, losstürmen",
+  "cat": "phrasal-verbs",
+  "ex": "I dashed off a quick email.",
+  "exde": "Ich habe schnell eine E-Mail hingeworfen.",
+  "form": "dashed off"
+ },
+ {
+  "en": "to dig out",
+  "de": "ausgraben, hervorkramen",
+  "cat": "phrasal-verbs",
+  "ex": "I dug out my old jacket.",
+  "exde": "Ich kramte meine alte Jacke hervor.",
+  "form": "dug out"
+ },
+ {
+  "en": "to dip into",
+  "de": "anzapfen",
+  "cat": "phrasal-verbs",
+  "ex": "I dipped into my savings.",
+  "exde": "Ich griff auf meine Ersparnisse zurück.",
+  "form": "dipped into"
+ },
+ {
+  "en": "to divide up",
+  "de": "aufteilen",
+  "cat": "phrasal-verbs",
+  "ex": "They divided up the money.",
+  "exde": "Sie teilten das Geld auf.",
+  "form": "divided up"
+ },
+ {
+  "en": "to do away with",
+  "de": "abschaffen",
+  "cat": "phrasal-verbs",
+  "ex": "They did away with the old rules.",
+  "exde": "Sie schafften die alten Regeln ab.",
+  "form": "did away with"
+ },
+ {
+  "en": "to doll up",
+  "de": "herausputzen",
+  "cat": "phrasal-verbs",
+  "ex": "They were all dolled up for the party.",
+  "exde": "Sie waren alle für die Party herausgeputzt.",
+  "form": "dolled up"
+ },
+ {
+  "en": "to double up",
+  "de": "sich krümmen",
+  "cat": "phrasal-verbs",
+  "ex": "He doubled up with laughter.",
+  "exde": "Er krümmte sich vor Lachen.",
+  "form": "doubled up"
+ },
+ {
+  "en": "to drag down",
+  "de": "herunterziehen",
+  "cat": "phrasal-verbs",
+  "ex": "Debt can drag down a family.",
+  "exde": "Schulden können eine Familie herunterziehen.",
+  "form": "drag down"
+ },
+ {
+  "en": "to draw back",
+  "de": "zurückweichen",
+  "cat": "phrasal-verbs",
+  "ex": "She drew back in fear.",
+  "exde": "Sie wich ängstlich zurück.",
+  "form": "drew back"
+ },
+ {
+  "en": "to draw on",
+  "de": "zurückgreifen auf",
+  "cat": "phrasal-verbs",
+  "ex": "He drew on his experience.",
+  "exde": "Er griff auf seine Erfahrung zurück.",
+  "form": "drew on"
+ },
+ {
+  "en": "to dress down",
+  "de": "sich leger kleiden",
+  "cat": "phrasal-verbs",
+  "ex": "We dress down on Fridays.",
+  "exde": "Freitags kleiden wir uns leger.",
+  "form": "dress down"
+ },
+ {
+  "en": "to drink up",
+  "de": "austrinken",
+  "cat": "phrasal-verbs",
+  "ex": "Drink up, we're leaving.",
+  "exde": "Trink aus, wir gehen.",
+  "form": "Drink up"
+ },
+ {
+  "en": "to drive off",
+  "de": "wegfahren",
+  "cat": "phrasal-verbs",
+  "ex": "The car drove off quickly.",
+  "exde": "Das Auto fuhr schnell davon.",
+  "form": "drove off"
+ },
+ {
+  "en": "to drop by",
+  "de": "vorbeischauen",
+  "cat": "phrasal-verbs",
+  "ex": "I'll drop by tomorrow.",
+  "exde": "Ich schaue morgen vorbei.",
+  "form": "drop by"
+ },
+ {
+  "en": "to drown out",
+  "de": "übertönen",
+  "cat": "phrasal-verbs",
+  "ex": "The music drowned out his voice.",
+  "exde": "Die Musik übertönte seine Stimme.",
+  "form": "drowned out"
+ },
+ {
+  "en": "to drum up",
+  "de": "auftreiben",
+  "cat": "phrasal-verbs",
+  "ex": "They drummed up support.",
+  "exde": "Sie trommelten Unterstützung zusammen.",
+  "form": "drummed up"
+ },
+ {
+  "en": "to dumb down",
+  "de": "vereinfachen",
+  "cat": "phrasal-verbs",
+  "ex": "Don't dumb down the news.",
+  "exde": "Vereinfache die Nachrichten nicht zu stark.",
+  "form": "dumb down"
+ },
+ {
+  "en": "to dust off",
+  "de": "abstauben",
+  "cat": "phrasal-verbs",
+  "ex": "He dusted off his old guitar.",
+  "exde": "Er staubte seine alte Gitarre ab.",
+  "form": "dusted off"
+ },
+ {
+  "en": "to ease up",
+  "de": "nachlassen",
+  "cat": "phrasal-verbs",
+  "ex": "Ease up on the pressure.",
+  "exde": "Lass mit dem Druck nach.",
+  "form": "Ease up"
+ },
+ {
+  "en": "to eat up",
+  "de": "aufessen",
+  "cat": "phrasal-verbs",
+  "ex": "Eat up your vegetables.",
+  "exde": "Iss dein Gemüse auf.",
+  "form": "Eat up"
+ },
+ {
+  "en": "to edge out",
+  "de": "knapp besiegen",
+  "cat": "phrasal-verbs",
+  "ex": "She edged out her rival.",
+  "exde": "Sie schlug ihre Rivalin knapp.",
+  "form": "edged out"
+ },
+ {
+  "en": "to end in",
+  "de": "enden in",
+  "cat": "phrasal-verbs",
+  "ex": "The match ended in a draw.",
+  "exde": "Das Spiel endete unentschieden.",
+  "form": "ended in"
+ },
+ {
+  "en": "to even out",
+  "de": "ausgleichen",
+  "cat": "phrasal-verbs",
+  "ex": "Prices will even out over time.",
+  "exde": "Die Preise gleichen sich mit der Zeit aus.",
+  "form": "even out"
+ },
+ {
+  "en": "to face off",
+  "de": "sich gegenüberstehen",
+  "cat": "phrasal-verbs",
+  "ex": "The two teams face off tonight.",
+  "exde": "Die beiden Teams treffen heute Abend aufeinander.",
+  "form": "face off"
+ },
+ {
+  "en": "to fade out",
+  "de": "ausblenden",
+  "cat": "phrasal-verbs",
+  "ex": "The music faded out.",
+  "exde": "Die Musik wurde ausgeblendet.",
+  "form": "faded out"
+ },
+ {
+  "en": "to fall back on",
+  "de": "zurückgreifen auf",
+  "cat": "phrasal-verbs",
+  "ex": "I can fall back on my savings.",
+  "exde": "Ich kann auf meine Ersparnisse zurückgreifen.",
+  "form": "fall back on"
+ },
+ {
+  "en": "to farm out",
+  "de": "auslagern",
+  "cat": "phrasal-verbs",
+  "ex": "They farm out the work.",
+  "exde": "Sie lagern die Arbeit aus.",
+  "form": "farm out"
+ },
+ {
+  "en": "to fess up",
+  "de": "gestehen",
+  "cat": "phrasal-verbs",
+  "ex": "Come on, fess up!",
+  "exde": "Komm schon, gesteh!",
+  "form": "fess up"
+ },
+ {
+  "en": "to fight off",
+  "de": "abwehren",
+  "cat": "phrasal-verbs",
+  "ex": "She fought off a cold.",
+  "exde": "Sie hat eine Erkältung abgewehrt.",
+  "form": "fought off"
+ },
+ {
+  "en": "to filter through",
+  "de": "durchsickern",
+  "cat": "phrasal-verbs",
+  "ex": "News filtered through slowly.",
+  "exde": "Die Nachricht sickerte langsam durch.",
+  "form": "filtered through"
+ },
+ {
+  "en": "to finish off",
+  "de": "abschließen, aufessen",
+  "cat": "phrasal-verbs",
+  "ex": "Let's finish off the cake.",
+  "exde": "Machen wir den Kuchen alle.",
+  "form": "finish off"
+ },
+ {
+  "en": "to finish up",
+  "de": "abschließen",
+  "cat": "phrasal-verbs",
+  "ex": "I'll finish up here.",
+  "exde": "Ich schließe hier ab.",
+  "form": "finish up"
+ },
+ {
+  "en": "to fire off",
+  "de": "abschicken",
+  "cat": "phrasal-verbs",
+  "ex": "He fired off an angry email.",
+  "exde": "Er schickte eine wütende E-Mail ab.",
+  "form": "fired off"
+ },
+ {
+  "en": "to firm up",
+  "de": "festigen",
+  "cat": "phrasal-verbs",
+  "ex": "We need to firm up the plans.",
+  "exde": "Wir müssen die Pläne festzurren.",
+  "form": "firm up"
+ },
+ {
+  "en": "to fish out",
+  "de": "herausfischen",
+  "cat": "phrasal-verbs",
+  "ex": "He fished out his keys.",
+  "exde": "Er fischte seine Schlüssel heraus.",
+  "form": "fished out"
+ },
+ {
+  "en": "to fizzle out",
+  "de": "im Sande verlaufen",
+  "cat": "phrasal-verbs",
+  "ex": "The protest fizzled out.",
+  "exde": "Der Protest verlief im Sande.",
+  "form": "fizzled out"
+ },
+ {
+  "en": "to flag down",
+  "de": "anhalten",
+  "cat": "phrasal-verbs",
+  "ex": "She flagged down a taxi.",
+  "exde": "Sie hielt ein Taxi an.",
+  "form": "flagged down"
+ },
+ {
+  "en": "to flesh out",
+  "de": "ausarbeiten",
+  "cat": "phrasal-verbs",
+  "ex": "Flesh out your ideas.",
+  "exde": "Arbeite deine Ideen aus.",
+  "form": "Flesh out"
+ },
+ {
+  "en": "to flip over",
+  "de": "umdrehen",
+  "cat": "phrasal-verbs",
+  "ex": "Flip over the pancake.",
+  "exde": "Wende den Pfannkuchen.",
+  "form": "Flip over"
+ },
+ {
+  "en": "to float around",
+  "de": "kursieren",
+  "cat": "phrasal-verbs",
+  "ex": "Rumours are floating around.",
+  "exde": "Gerüchte kursieren.",
+  "form": "floating around"
+ },
+ {
+  "en": "to fly by",
+  "de": "wie im Flug vergehen",
+  "cat": "phrasal-verbs",
+  "ex": "The weeks flew by.",
+  "exde": "Die Wochen vergingen wie im Flug.",
+  "form": "flew by"
+ },
+ {
+  "en": "to fob off",
+  "de": "abspeisen",
+  "cat": "phrasal-verbs",
+  "ex": "Don't be fobbed off with excuses.",
+  "exde": "Lass dich nicht mit Ausreden abspeisen.",
+  "form": "fobbed off"
+ },
+ {
+  "en": "to fold up",
+  "de": "zusammenfalten",
+  "cat": "phrasal-verbs",
+  "ex": "Fold up the map.",
+  "exde": "Falte die Karte zusammen.",
+  "form": "Fold up"
+ },
+ {
+  "en": "to follow through",
+  "de": "durchziehen",
+  "cat": "phrasal-verbs",
+  "ex": "She never follows through.",
+  "exde": "Sie zieht nie etwas durch.",
+  "form": "follows through"
+ },
+ {
+  "en": "to fool around",
+  "de": "herumalbern",
+  "cat": "phrasal-verbs",
+  "ex": "Stop fooling around!",
+  "exde": "Hör auf herumzualbern!",
+  "form": "fooling around"
+ },
+ {
+  "en": "to freeze out",
+  "de": "ausgrenzen",
+  "cat": "phrasal-verbs",
+  "ex": "He was frozen out of the group.",
+  "exde": "Er wurde aus der Gruppe ausgegrenzt.",
+  "form": "frozen out"
+ },
+ {
+  "en": "to freshen up",
+  "de": "sich frisch machen",
+  "cat": "phrasal-verbs",
+  "ex": "I'll freshen up before dinner.",
+  "exde": "Ich mache mich vor dem Essen frisch.",
+  "form": "freshen up"
+ },
+ {
+  "en": "to gather round",
+  "de": "sich versammeln",
+  "cat": "phrasal-verbs",
+  "ex": "Gather round, everyone.",
+  "exde": "Versammelt euch, alle.",
+  "form": "Gather round"
+ },
+ {
+  "en": "to get behind",
+  "de": "unterstützen",
+  "cat": "phrasal-verbs",
+  "ex": "We all got behind the idea.",
+  "exde": "Wir stellten uns alle hinter die Idee.",
+  "form": "got behind"
+ },
+ {
+  "en": "to get down",
+  "de": "unterkriegen, deprimieren",
+  "cat": "phrasal-verbs",
+  "ex": "Don't let it get you down.",
+  "exde": "Lass dich davon nicht unterkriegen.",
+  "form": "get you down"
+ },
+ {
+  "en": "to get even with",
+  "de": "heimzahlen",
+  "cat": "phrasal-verbs",
+  "ex": "I'll get even with him.",
+  "exde": "Ich zahle es ihm heim.",
+  "form": "get even with"
+ },
+ {
+  "en": "to get round to",
+  "de": "dazu kommen",
+  "cat": "phrasal-verbs",
+  "ex": "I never got round to it.",
+  "exde": "Ich bin nie dazu gekommen.",
+  "form": "got round to"
+ },
+ {
+  "en": "to give over",
+  "de": "aufhören",
+  "cat": "phrasal-verbs",
+  "ex": "Give over, will you!",
+  "exde": "Hör doch auf!",
+  "form": "Give over"
+ },
+ {
+  "en": "to glance over",
+  "de": "überfliegen",
+  "cat": "phrasal-verbs",
+  "ex": "I glanced over the report.",
+  "exde": "Ich überflog den Bericht.",
+  "form": "glanced over"
+ },
+ {
+  "en": "to go about",
+  "de": "angehen",
+  "cat": "phrasal-verbs",
+  "ex": "How do I go about it?",
+  "exde": "Wie gehe ich es an?",
+  "form": "go about"
+ },
+ {
+  "en": "to go back on",
+  "de": "brechen (Versprechen)",
+  "cat": "phrasal-verbs",
+  "ex": "He went back on his word.",
+  "exde": "Er brach sein Wort.",
+  "form": "went back on"
+ },
+ {
+  "en": "to go by",
+  "de": "vergehen, sich richten nach",
+  "cat": "phrasal-verbs",
+  "ex": "Time goes by quickly.",
+  "exde": "Die Zeit vergeht schnell.",
+  "form": "goes by"
+ },
+ {
+  "en": "to go round",
+  "de": "reichen",
+  "cat": "phrasal-verbs",
+  "ex": "Is there enough food to go round?",
+  "exde": "Reicht das Essen für alle?",
+  "form": "go round"
+ },
+ {
+  "en": "to go with",
+  "de": "passen zu",
+  "cat": "phrasal-verbs",
+  "ex": "Red wine goes with meat.",
+  "exde": "Rotwein passt zu Fleisch.",
+  "form": "goes with"
+ },
+ {
+  "en": "to gobble up",
+  "de": "verschlingen",
+  "cat": "phrasal-verbs",
+  "ex": "He gobbled up his dinner.",
+  "exde": "Er verschlang sein Abendessen.",
+  "form": "gobbled up"
+ },
+ {
+  "en": "to grind down",
+  "de": "zermürben",
+  "cat": "phrasal-verbs",
+  "ex": "She was ground down by criticism.",
+  "exde": "Sie wurde von der Kritik zermürbt.",
+  "form": "ground down"
+ },
+ {
+  "en": "to grow into",
+  "de": "hineinwachsen",
+  "cat": "phrasal-verbs",
+  "ex": "He grew into the role.",
+  "exde": "Er wuchs in die Rolle hinein.",
+  "form": "grew into"
+ },
+ {
+  "en": "to grow on",
+  "de": "sympathischer werden",
+  "cat": "phrasal-verbs",
+  "ex": "This city will grow on you.",
+  "exde": "Diese Stadt wird dir mit der Zeit gefallen.",
+  "form": "grow on"
+ },
+ {
+  "en": "to grow out of",
+  "de": "herauswachsen aus",
+  "cat": "phrasal-verbs",
+  "ex": "Kids grow out of clothes fast.",
+  "exde": "Kinder wachsen schnell aus Kleidung heraus.",
+  "form": "grow out of"
+ },
+ {
+  "en": "to hack off",
+  "de": "ärgern",
+  "cat": "phrasal-verbs",
+  "ex": "That really hacks off the customers.",
+  "exde": "Das ärgert die Kunden wirklich.",
+  "form": "hacks off"
+ },
+ {
+  "en": "to hammer out",
+  "de": "aushandeln",
+  "cat": "phrasal-verbs",
+  "ex": "They hammered out a deal.",
+  "exde": "Sie handelten eine Einigung aus.",
+  "form": "hammered out"
+ },
+ {
+  "en": "to hand around",
+  "de": "herumreichen",
+  "cat": "phrasal-verbs",
+  "ex": "She handed around the cake.",
+  "exde": "Sie reichte den Kuchen herum.",
+  "form": "handed around"
+ },
+ {
+  "en": "to hand back",
+  "de": "zurückgeben",
+  "cat": "phrasal-verbs",
+  "ex": "The teacher handed back the essays.",
+  "exde": "Die Lehrerin gab die Aufsätze zurück.",
+  "form": "handed back"
+ },
+ {
+  "en": "to hang about",
+  "de": "herumlungern, trödeln",
+  "cat": "phrasal-verbs",
+  "ex": "Don't hang about, we're late.",
+  "exde": "Trödel nicht, wir sind spät dran.",
+  "form": "hang about"
+ },
+ {
+  "en": "to hang onto",
+  "de": "festhalten",
+  "cat": "phrasal-verbs",
+  "ex": "Hang onto your ticket.",
+  "exde": "Behalte deine Fahrkarte.",
+  "form": "Hang onto"
+ },
+ {
+  "en": "to harp on",
+  "de": "herumreiten auf",
+  "cat": "phrasal-verbs",
+  "ex": "Stop harping on about it.",
+  "exde": "Hör auf, darauf herumzureiten.",
+  "form": "harping on"
+ },
+ {
+  "en": "to haul in",
+  "de": "festnehmen",
+  "cat": "phrasal-verbs",
+  "ex": "The police hauled in two suspects.",
+  "exde": "Die Polizei nahm zwei Verdächtige fest.",
+  "form": "hauled in"
+ },
+ {
+  "en": "to head off",
+  "de": "aufbrechen, abfangen",
+  "cat": "phrasal-verbs",
+  "ex": "We headed off at dawn.",
+  "exde": "Wir brachen im Morgengrauen auf.",
+  "form": "headed off"
+ },
+ {
+  "en": "to help out",
+  "de": "aushelfen",
+  "cat": "phrasal-verbs",
+  "ex": "Can you help out on Saturday?",
+  "exde": "Kannst du am Samstag aushelfen?",
+  "form": "help out"
+ },
+ {
+  "en": "to hem in",
+  "de": "einengen",
+  "cat": "phrasal-verbs",
+  "ex": "Mountains hem in the village.",
+  "exde": "Berge schließen das Dorf ein.",
+  "form": "hem in"
+ },
+ {
+  "en": "to hit out at",
+  "de": "scharf angreifen",
+  "cat": "phrasal-verbs",
+  "ex": "He hit out at the critics.",
+  "exde": "Er griff die Kritiker scharf an.",
+  "form": "hit out at"
+ },
+ {
+  "en": "to hit upon",
+  "de": "stoßen auf",
+  "cat": "phrasal-verbs",
+  "ex": "She hit upon a solution.",
+  "exde": "Sie stieß auf eine Lösung.",
+  "form": "hit upon"
+ },
+ {
+  "en": "to hold against",
+  "de": "nachtragen",
+  "cat": "phrasal-verbs",
+  "ex": "I won't hold it against you.",
+  "exde": "Ich trage es dir nicht nach.",
+  "form": "hold it against you"
+ },
+ {
+  "en": "to hold forth",
+  "de": "sich auslassen",
+  "cat": "phrasal-verbs",
+  "ex": "He held forth about politics.",
+  "exde": "Er ließ sich lang über Politik aus.",
+  "form": "held forth"
+ },
+ {
+  "en": "to hold off",
+  "de": "aufschieben, ausbleiben",
+  "cat": "phrasal-verbs",
+  "ex": "The rain held off all day.",
+  "exde": "Der Regen blieb den ganzen Tag aus.",
+  "form": "held off"
+ },
+ {
+  "en": "to hunker down",
+  "de": "sich verschanzen",
+  "cat": "phrasal-verbs",
+  "ex": "We hunkered down for the storm.",
+  "exde": "Wir verschanzten uns vor dem Sturm.",
+  "form": "hunkered down"
+ },
+ {
+  "en": "to hush up",
+  "de": "vertuschen",
+  "cat": "phrasal-verbs",
+  "ex": "They hushed up the scandal.",
+  "exde": "Sie vertuschten den Skandal.",
+  "form": "hushed up"
+ },
+ {
+  "en": "to jazz up",
+  "de": "aufpeppen",
+  "cat": "phrasal-verbs",
+  "ex": "Let's jazz up the room.",
+  "exde": "Peppen wir das Zimmer auf.",
+  "form": "jazz up"
+ },
+ {
+  "en": "to jet off",
+  "de": "losfliegen",
+  "cat": "phrasal-verbs",
+  "ex": "They jetted off to Spain.",
+  "exde": "Sie flogen nach Spanien ab.",
+  "form": "jetted off"
+ },
+ {
+  "en": "to keep at",
+  "de": "dranbleiben",
+  "cat": "phrasal-verbs",
+  "ex": "Keep at it, you're nearly there.",
+  "exde": "Bleib dran, du bist fast da.",
+  "form": "Keep at it"
+ },
+ {
+  "en": "to keep from",
+  "de": "abhalten von",
+  "cat": "phrasal-verbs",
+  "ex": "I couldn't keep from laughing.",
+  "exde": "Ich konnte mir das Lachen nicht verkneifen.",
+  "form": "keep from"
+ },
+ {
+  "en": "to keep going",
+  "de": "weitermachen",
+  "cat": "phrasal-verbs",
+  "ex": "Just keep going.",
+  "exde": "Mach einfach weiter.",
+  "form": "keep going"
+ },
+ {
+  "en": "to kill off",
+  "de": "ausrotten, eingehen lassen",
+  "cat": "phrasal-verbs",
+  "ex": "The frost killed off the plants.",
+  "exde": "Der Frost ließ die Pflanzen eingehen.",
+  "form": "killed off"
+ },
+ {
+  "en": "to knuckle down",
+  "de": "sich reinknien",
+  "cat": "phrasal-verbs",
+  "ex": "It's time to knuckle down.",
+  "exde": "Es wird Zeit, sich reinzuknien.",
+  "form": "knuckle down"
+ },
+ {
+  "en": "to knock back",
+  "de": "hinunterkippen",
+  "cat": "phrasal-verbs",
+  "ex": "He knocked back his drink.",
+  "exde": "Er kippte sein Getränk hinunter.",
+  "form": "knocked back"
+ },
+ {
+  "en": "to knock over",
+  "de": "umstoßen",
+  "cat": "phrasal-verbs",
+  "ex": "Someone knocked over the vase.",
+  "exde": "Jemand hat die Vase umgestoßen.",
+  "form": "knocked over"
+ },
+ {
+  "en": "to lap up",
+  "de": "aufsaugen",
+  "cat": "phrasal-verbs",
+  "ex": "She lapped up the praise.",
+  "exde": "Sie sog das Lob auf.",
+  "form": "lapped up"
+ },
+ {
+  "en": "to laugh off",
+  "de": "weglachen",
+  "cat": "phrasal-verbs",
+  "ex": "He laughed off the insult.",
+  "exde": "Er lachte die Beleidigung weg.",
+  "form": "laughed off"
+ },
+ {
+  "en": "to lay aside",
+  "de": "beiseitelegen",
+  "cat": "phrasal-verbs",
+  "ex": "She laid aside her book.",
+  "exde": "Sie legte ihr Buch beiseite.",
+  "form": "laid aside"
+ },
+ {
+  "en": "to lay into",
+  "de": "herfallen über",
+  "cat": "phrasal-verbs",
+  "ex": "He laid into his opponent.",
+  "exde": "Er fiel über seinen Gegner her.",
+  "form": "laid into"
+ },
+ {
+  "en": "to lay on",
+  "de": "bereitstellen",
+  "cat": "phrasal-verbs",
+  "ex": "They laid on a huge buffet.",
+  "exde": "Sie boten ein riesiges Büfett.",
+  "form": "laid on"
+ },
+ {
+  "en": "to lead on",
+  "de": "an der Nase herumführen",
+  "cat": "phrasal-verbs",
+  "ex": "Don't lead on people you don't like.",
+  "exde": "Führe keine Leute an der Nase herum, die du nicht magst.",
+  "form": "lead on"
+ },
+ {
+  "en": "to lead up to",
+  "de": "hinführen zu",
+  "cat": "phrasal-verbs",
+  "ex": "What led up to the argument?",
+  "exde": "Was ging dem Streit voraus?",
+  "form": "led up to"
+ },
+ {
+  "en": "to lean on",
+  "de": "sich stützen auf, unter Druck setzen",
+  "cat": "phrasal-verbs",
+  "ex": "He leaned on his friends.",
+  "exde": "Er stützte sich auf seine Freunde.",
+  "form": "leaned on"
+ },
+ {
+  "en": "to leave off",
+  "de": "aufhören",
+  "cat": "phrasal-verbs",
+  "ex": "Let's start where we left off.",
+  "exde": "Fangen wir da an, wo wir aufgehört haben.",
+  "form": "left off"
+ },
+ {
+  "en": "to let go",
+  "de": "loslassen, entlassen",
+  "cat": "phrasal-verbs",
+  "ex": "Don't let go of the rope.",
+  "exde": "Lass das Seil nicht los.",
+  "form": "let go"
+ },
+ {
+  "en": "to level with",
+  "de": "ehrlich sein zu",
+  "cat": "phrasal-verbs",
+  "ex": "I'll level with you.",
+  "exde": "Ich bin ganz ehrlich zu dir.",
+  "form": "level with"
+ },
+ {
+  "en": "to lie around",
+  "de": "herumliegen",
+  "cat": "phrasal-verbs",
+  "ex": "Clothes lie around everywhere.",
+  "exde": "Überall liegen Kleider herum.",
+  "form": "lie around"
+ },
+ {
+  "en": "to lie in",
+  "de": "ausschlafen",
+  "cat": "phrasal-verbs",
+  "ex": "I lie in on Sundays.",
+  "exde": "Sonntags schlafe ich aus.",
+  "form": "lie in"
+ },
+ {
+  "en": "to lift off",
+  "de": "abheben (Rakete)",
+  "cat": "phrasal-verbs",
+  "ex": "The rocket lifted off.",
+  "exde": "Die Rakete hob ab.",
+  "form": "lifted off"
+ },
+ {
+  "en": "to limber up",
+  "de": "sich lockern",
+  "cat": "phrasal-verbs",
+  "ex": "Limber up before the race.",
+  "exde": "Lockere dich vor dem Rennen auf.",
+  "form": "Limber up"
+ },
+ {
+  "en": "to link up",
+  "de": "sich verbinden",
+  "cat": "phrasal-verbs",
+  "ex": "The two systems link up.",
+  "exde": "Die beiden Systeme verbinden sich.",
+  "form": "link up"
+ },
+ {
+  "en": "to listen in",
+  "de": "mithören",
+  "cat": "phrasal-verbs",
+  "ex": "Someone was listening in.",
+  "exde": "Jemand hat mitgehört.",
+  "form": "listening in"
+ },
+ {
+  "en": "to live down",
+  "de": "vergessen machen",
+  "cat": "phrasal-verbs",
+  "ex": "He'll never live down that mistake.",
+  "exde": "Diesen Fehler wird man ihm nie vergessen.",
+  "form": "live down"
+ },
+ {
+  "en": "to load up",
+  "de": "beladen",
+  "cat": "phrasal-verbs",
+  "ex": "We loaded up the car.",
+  "exde": "Wir beluden das Auto.",
+  "form": "loaded up"
+ },
+ {
+  "en": "to lock in",
+  "de": "festschreiben",
+  "cat": "phrasal-verbs",
+  "ex": "They locked in a low rate.",
+  "exde": "Sie sicherten sich einen niedrigen Zins.",
+  "form": "locked in"
+ },
+ {
+  "en": "to look ahead",
+  "de": "vorausschauen",
+  "cat": "phrasal-verbs",
+  "ex": "We must look ahead.",
+  "exde": "Wir müssen vorausschauen.",
+  "form": "look ahead"
+ },
+ {
+  "en": "to look around",
+  "de": "sich umsehen",
+  "cat": "phrasal-verbs",
+  "ex": "I'm just looking around.",
+  "exde": "Ich schaue mich nur um.",
+  "form": "looking around"
+ },
+ {
+  "en": "to look in on",
+  "de": "nach jemandem sehen",
+  "cat": "phrasal-verbs",
+  "ex": "I'll look in on your cat.",
+  "exde": "Ich schaue bei deiner Katze vorbei.",
+  "form": "look in on"
+ },
+ {
+  "en": "to look on",
+  "de": "zuschauen",
+  "cat": "phrasal-verbs",
+  "ex": "The crowd looked on.",
+  "exde": "Die Menge sah zu.",
+  "form": "looked on"
+ },
+ {
+  "en": "to lose out",
+  "de": "das Nachsehen haben",
+  "cat": "phrasal-verbs",
+  "ex": "Small shops lose out to big chains.",
+  "exde": "Kleine Läden ziehen gegen Ketten den Kürzeren.",
+  "form": "lose out"
+ },
+ {
+  "en": "to lump together",
+  "de": "in einen Topf werfen",
+  "cat": "phrasal-verbs",
+  "ex": "Don't lump them all together.",
+  "exde": "Wirf sie nicht alle in einen Topf.",
+  "form": "lump them all together"
+ },
+ {
+  "en": "to make for",
+  "de": "zusteuern auf",
+  "cat": "phrasal-verbs",
+  "ex": "We made for the exit.",
+  "exde": "Wir hielten auf den Ausgang zu.",
+  "form": "made for"
+ },
+ {
+  "en": "to make into",
+  "de": "verarbeiten zu",
+  "cat": "phrasal-verbs",
+  "ex": "They made the book into a film.",
+  "exde": "Sie verfilmten das Buch.",
+  "form": "made the book into"
+ },
+ {
+  "en": "to mark down",
+  "de": "herabsetzen",
+  "cat": "phrasal-verbs",
+  "ex": "Prices were marked down by 30%.",
+  "exde": "Die Preise wurden um 30 % gesenkt.",
+  "form": "marked down"
+ },
+ {
+  "en": "to mark up",
+  "de": "aufschlagen",
+  "cat": "phrasal-verbs",
+  "ex": "Shops mark up prices.",
+  "exde": "Läden schlagen auf die Preise auf.",
+  "form": "mark up"
+ },
+ {
+  "en": "to measure up",
+  "de": "mithalten",
+  "cat": "phrasal-verbs",
+  "ex": "He didn't measure up.",
+  "exde": "Er hat die Erwartungen nicht erfüllt.",
+  "form": "measure up"
+ },
+ {
+  "en": "to melt down",
+  "de": "einschmelzen",
+  "cat": "phrasal-verbs",
+  "ex": "They melted down the old coins.",
+  "exde": "Sie schmolzen die alten Münzen ein.",
+  "form": "melted down"
+ },
+ {
+  "en": "to mess about",
+  "de": "herumalbern",
+  "cat": "phrasal-verbs",
+  "ex": "Stop messing about!",
+  "exde": "Hör auf herumzualbern!",
+  "form": "messing about"
+ },
+ {
+  "en": "to mill around",
+  "de": "herumstehen",
+  "cat": "phrasal-verbs",
+  "ex": "People milled around outside.",
+  "exde": "Leute standen draußen herum.",
+  "form": "milled around"
+ },
+ {
+  "en": "to mind out",
+  "de": "aufpassen",
+  "cat": "phrasal-verbs",
+  "ex": "Mind out, the floor is wet.",
+  "exde": "Pass auf, der Boden ist nass.",
+  "form": "Mind out"
+ },
+ {
+  "en": "to mist up",
+  "de": "beschlagen",
+  "cat": "phrasal-verbs",
+  "ex": "The windows misted up.",
+  "exde": "Die Fenster beschlugen.",
+  "form": "misted up"
+ },
+ {
+  "en": "to mock up",
+  "de": "nachbauen",
+  "cat": "phrasal-verbs",
+  "ex": "They mocked up a prototype.",
+  "exde": "Sie bauten einen Prototyp nach.",
+  "form": "mocked up"
+ },
+ {
+  "en": "to muck about",
+  "de": "herumalbern",
+  "cat": "phrasal-verbs",
+  "ex": "The kids were mucking about.",
+  "exde": "Die Kinder alberten herum.",
+  "form": "mucking about"
+ },
+ {
+  "en": "to muddle through",
+  "de": "sich durchwursteln",
+  "cat": "phrasal-verbs",
+  "ex": "We'll muddle through somehow.",
+  "exde": "Wir wursteln uns irgendwie durch.",
+  "form": "muddle through"
+ },
+ {
+  "en": "to mull over",
+  "de": "nachdenken über",
+  "cat": "phrasal-verbs",
+  "ex": "She mulled over the offer.",
+  "exde": "Sie überlegte sich das Angebot.",
+  "form": "mulled over"
+ },
+ {
+  "en": "to narrow down",
+  "de": "eingrenzen",
+  "cat": "phrasal-verbs",
+  "ex": "We narrowed down the list.",
+  "exde": "Wir grenzten die Liste ein.",
+  "form": "narrowed down"
+ },
+ {
+  "en": "to nip out",
+  "de": "kurz rausgehen",
+  "cat": "phrasal-verbs",
+  "ex": "I'll nip out for milk.",
+  "exde": "Ich gehe kurz Milch holen.",
+  "form": "nip out"
+ },
+ {
+  "en": "to nose around",
+  "de": "herumschnüffeln",
+  "cat": "phrasal-verbs",
+  "ex": "He nosed around my desk.",
+  "exde": "Er schnüffelte an meinem Schreibtisch herum.",
+  "form": "nosed around"
+ },
+ {
+  "en": "to opt out",
+  "de": "aussteigen",
+  "cat": "phrasal-verbs",
+  "ex": "You can opt out at any time.",
+  "exde": "Du kannst jederzeit aussteigen.",
+  "form": "opt out"
+ },
+ {
+  "en": "to order about",
+  "de": "herumkommandieren",
+  "cat": "phrasal-verbs",
+  "ex": "Stop ordering me about.",
+  "exde": "Hör auf, mich herumzukommandieren.",
+  "form": "ordering me about"
+ },
+ {
+  "en": "to pack in",
+  "de": "hinschmeißen",
+  "cat": "phrasal-verbs",
+  "ex": "He packed in his job.",
+  "exde": "Er hat seinen Job hingeschmissen.",
+  "form": "packed in"
+ },
+ {
+  "en": "to pack up",
+  "de": "zusammenpacken, kaputtgehen",
+  "cat": "phrasal-verbs",
+  "ex": "I packed up and left.",
+  "exde": "Ich packte zusammen und ging.",
+  "form": "packed up"
+ },
+ {
+  "en": "to paper over",
+  "de": "übertünchen",
+  "cat": "phrasal-verbs",
+  "ex": "They papered over the cracks.",
+  "exde": "Sie übertünchten die Risse.",
+  "form": "papered over"
+ },
+ {
+  "en": "to pare down",
+  "de": "reduzieren",
+  "cat": "phrasal-verbs",
+  "ex": "We pared down the budget.",
+  "exde": "Wir kürzten das Budget zusammen.",
+  "form": "pared down"
+ },
+ {
+  "en": "to part with",
+  "de": "sich trennen von",
+  "cat": "phrasal-verbs",
+  "ex": "I hate to part with my books.",
+  "exde": "Ich trenne mich ungern von meinen Büchern.",
+  "form": "part with"
+ },
+ {
+  "en": "to pass by",
+  "de": "vorbeigehen",
+  "cat": "phrasal-verbs",
+  "ex": "I pass by the bakery daily.",
+  "exde": "Ich komme täglich an der Bäckerei vorbei.",
+  "form": "pass by"
+ },
+ {
+  "en": "to pass off as",
+  "de": "ausgeben als",
+  "cat": "phrasal-verbs",
+  "ex": "She passed the copy off as an original.",
+  "exde": "Sie gab die Kopie als Original aus.",
+  "form": "passed the copy off as"
+ },
+ {
+  "en": "to pass round",
+  "de": "herumreichen",
+  "cat": "phrasal-verbs",
+  "ex": "Pass round the plates.",
+  "exde": "Reich die Teller herum.",
+  "form": "Pass round"
+ },
+ {
+  "en": "to pay up",
+  "de": "zahlen",
+  "cat": "phrasal-verbs",
+  "ex": "Pay up or we'll sue.",
+  "exde": "Zahlen Sie, sonst verklagen wir Sie.",
+  "form": "Pay up"
+ },
+ {
+  "en": "to peel off",
+  "de": "abziehen, abblättern",
+  "cat": "phrasal-verbs",
+  "ex": "The paint is peeling off.",
+  "exde": "Die Farbe blättert ab.",
+  "form": "peeling off"
+ },
+ {
+  "en": "to pencil in",
+  "de": "vormerken",
+  "cat": "phrasal-verbs",
+  "ex": "I'll pencil in Tuesday.",
+  "exde": "Ich merke Dienstag vor.",
+  "form": "pencil in"
+ },
+ {
+  "en": "to perk up",
+  "de": "munter werden",
+  "cat": "phrasal-verbs",
+  "ex": "She perked up after lunch.",
+  "exde": "Sie wurde nach dem Mittagessen munterer.",
+  "form": "perked up"
+ },
+ {
+  "en": "to pick on",
+  "de": "herumhacken auf",
+  "cat": "phrasal-verbs",
+  "ex": "Stop picking on your brother.",
+  "exde": "Hör auf, auf deinem Bruder herumzuhacken.",
+  "form": "picking on"
+ },
+ {
+  "en": "to pick over",
+  "de": "durchsehen",
+  "cat": "phrasal-verbs",
+  "ex": "She picked over the fruit.",
+  "exde": "Sie suchte das Obst durch.",
+  "form": "picked over"
+ },
+ {
+  "en": "to pig out",
+  "de": "sich vollstopfen",
+  "cat": "phrasal-verbs",
+  "ex": "We pigged out on pizza.",
+  "exde": "Wir haben uns mit Pizza vollgestopft.",
+  "form": "pigged out"
+ },
+ {
+  "en": "to pipe down",
+  "de": "still sein",
+  "cat": "phrasal-verbs",
+  "ex": "Pipe down, I'm working!",
+  "exde": "Sei still, ich arbeite!",
+  "form": "Pipe down"
+ },
+ {
+  "en": "to pitch in",
+  "de": "mit anpacken",
+  "cat": "phrasal-verbs",
+  "ex": "Everyone pitched in.",
+  "exde": "Alle packten mit an.",
+  "form": "pitched in"
+ },
+ {
+  "en": "to play along",
+  "de": "mitspielen",
+  "cat": "phrasal-verbs",
+  "ex": "I decided to play along.",
+  "exde": "Ich beschloss mitzuspielen.",
+  "form": "play along"
+ },
+ {
+  "en": "to play around",
+  "de": "herumspielen",
+  "cat": "phrasal-verbs",
+  "ex": "He likes to play around with code.",
+  "exde": "Er probiert gern mit Code herum.",
+  "form": "play around"
+ },
+ {
+  "en": "to play back",
+  "de": "abspielen",
+  "cat": "phrasal-verbs",
+  "ex": "Play back the recording.",
+  "exde": "Spiel die Aufnahme ab.",
+  "form": "Play back"
+ },
+ {
+  "en": "to play up",
+  "de": "Probleme machen",
+  "cat": "phrasal-verbs",
+  "ex": "My laptop is playing up.",
+  "exde": "Mein Laptop spinnt.",
+  "form": "playing up"
+ },
+ {
+  "en": "to plough on",
+  "de": "unbeirrt weitermachen",
+  "cat": "phrasal-verbs",
+  "ex": "She ploughed on regardless.",
+  "exde": "Sie machte unbeirrt weiter.",
+  "form": "ploughed on"
+ },
+ {
+  "en": "to plough through",
+  "de": "sich durchkämpfen",
+  "cat": "phrasal-verbs",
+  "ex": "I ploughed through the report.",
+  "exde": "Ich kämpfte mich durch den Bericht.",
+  "form": "ploughed through"
+ },
+ {
+  "en": "to point to",
+  "de": "hindeuten auf",
+  "cat": "phrasal-verbs",
+  "ex": "Everything points to a mistake.",
+  "exde": "Alles deutet auf einen Fehler hin.",
+  "form": "points to"
+ },
+ {
+  "en": "to polish off",
+  "de": "verputzen",
+  "cat": "phrasal-verbs",
+  "ex": "He polished off the pizza.",
+  "exde": "Er verputzte die Pizza.",
+  "form": "polished off"
+ },
+ {
+  "en": "to pore over",
+  "de": "studieren",
+  "cat": "phrasal-verbs",
+  "ex": "She pored over the maps.",
+  "exde": "Sie vertiefte sich in die Karten.",
+  "form": "pored over"
+ },
+ {
+  "en": "to pour out",
+  "de": "ausschütten",
+  "cat": "phrasal-verbs",
+  "ex": "He poured out his troubles.",
+  "exde": "Er schüttete sein Herz aus.",
+  "form": "poured out"
+ },
+ {
+  "en": "to power down",
+  "de": "herunterfahren",
+  "cat": "phrasal-verbs",
+  "ex": "Power down the computer.",
+  "exde": "Fahre den Computer herunter.",
+  "form": "Power down"
+ },
+ {
+  "en": "to prop up",
+  "de": "stützen",
+  "cat": "phrasal-verbs",
+  "ex": "The state props up the industry.",
+  "exde": "Der Staat stützt die Branche.",
+  "form": "props up"
+ },
+ {
+  "en": "to psych up",
+  "de": "aufputschen",
+  "cat": "phrasal-verbs",
+  "ex": "Athletes psych up before a race.",
+  "exde": "Sportler peitschen sich vor einem Rennen auf.",
+  "form": "psych up"
+ },
+ {
+  "en": "to pull ahead",
+  "de": "sich absetzen",
+  "cat": "phrasal-verbs",
+  "ex": "She pulled ahead in the last lap.",
+  "exde": "Sie setzte sich in der letzten Runde ab.",
+  "form": "pulled ahead"
+ },
+ {
+  "en": "to pump up",
+  "de": "aufpumpen",
+  "cat": "phrasal-verbs",
+  "ex": "Pump up the tyres.",
+  "exde": "Pump die Reifen auf.",
+  "form": "Pump up"
+ },
+ {
+  "en": "to put by",
+  "de": "zurücklegen",
+  "cat": "phrasal-verbs",
+  "ex": "I put by a little each month.",
+  "exde": "Ich lege jeden Monat etwas zurück.",
+  "form": "put by"
+ },
+ {
+  "en": "to put forth",
+  "de": "vorbringen",
+  "cat": "phrasal-verbs",
+  "ex": "She put forth a theory.",
+  "exde": "Sie stellte eine Theorie auf.",
+  "form": "put forth"
+ },
+ {
+  "en": "to put over",
+  "de": "rüberbringen",
+  "cat": "phrasal-verbs",
+  "ex": "He put over his message well.",
+  "exde": "Er brachte seine Botschaft gut rüber.",
+  "form": "put over"
+ },
+ {
+  "en": "to rack up",
+  "de": "anhäufen",
+  "cat": "phrasal-verbs",
+  "ex": "She racked up huge bills.",
+  "exde": "Sie häufte hohe Rechnungen an.",
+  "form": "racked up"
+ },
+ {
+  "en": "to rake in",
+  "de": "einstreichen",
+  "cat": "phrasal-verbs",
+  "ex": "The film raked in millions.",
+  "exde": "Der Film spielte Millionen ein.",
+  "form": "raked in"
+ },
+ {
+  "en": "to ramp up",
+  "de": "hochfahren",
+  "cat": "phrasal-verbs",
+  "ex": "They ramped up production.",
+  "exde": "Sie fuhren die Produktion hoch.",
+  "form": "ramped up"
+ },
+ {
+  "en": "to rattle off",
+  "de": "herunterrasseln",
+  "cat": "phrasal-verbs",
+  "ex": "He rattled off the names.",
+  "exde": "Er ratterte die Namen herunter.",
+  "form": "rattled off"
+ },
+ {
+  "en": "to rave about",
+  "de": "schwärmen von",
+  "cat": "phrasal-verbs",
+  "ex": "She raved about the food.",
+  "exde": "Sie schwärmte vom Essen.",
+  "form": "raved about"
+ },
+ {
+  "en": "to reach for",
+  "de": "greifen nach",
+  "cat": "phrasal-verbs",
+  "ex": "He reached for his glasses.",
+  "exde": "Er griff nach seiner Brille.",
+  "form": "reached for"
+ },
+ {
+  "en": "to reel off",
+  "de": "herunterleiern",
+  "cat": "phrasal-verbs",
+  "ex": "She reeled off a list.",
+  "exde": "Sie leierte eine Liste herunter.",
+  "form": "reeled off"
+ },
+ {
+  "en": "to ride out",
+  "de": "überstehen",
+  "cat": "phrasal-verbs",
+  "ex": "They rode out the storm.",
+  "exde": "Sie überstanden den Sturm.",
+  "form": "rode out"
+ },
+ {
+  "en": "to rip off",
+  "de": "übers Ohr hauen",
+  "cat": "phrasal-verbs",
+  "ex": "We got ripped off at the market.",
+  "exde": "Wir wurden auf dem Markt abgezockt.",
+  "form": "ripped off"
+ },
+ {
+  "en": "to rip up",
+  "de": "zerreißen",
+  "cat": "phrasal-verbs",
+  "ex": "She ripped up the letter.",
+  "exde": "Sie zerriss den Brief.",
+  "form": "ripped up"
+ },
+ {
+  "en": "to rock up",
+  "de": "aufkreuzen",
+  "cat": "phrasal-verbs",
+  "ex": "He rocked up an hour late.",
+  "exde": "Er kreuzte eine Stunde zu spät auf.",
+  "form": "rocked up"
+ },
+ {
+  "en": "to roll back",
+  "de": "zurückdrehen",
+  "cat": "phrasal-verbs",
+  "ex": "They rolled back the tax rise.",
+  "exde": "Sie nahmen die Steuererhöhung zurück.",
+  "form": "rolled back"
+ },
+ {
+  "en": "to roll in",
+  "de": "hereinkommen",
+  "cat": "phrasal-verbs",
+  "ex": "Orders are rolling in.",
+  "exde": "Die Bestellungen laufen ein.",
+  "form": "rolling in"
+ },
+ {
+  "en": "to root out",
+  "de": "ausmerzen",
+  "cat": "phrasal-verbs",
+  "ex": "They rooted out corruption.",
+  "exde": "Sie rotteten die Korruption aus.",
+  "form": "rooted out"
+ },
+ {
+  "en": "to rope in",
+  "de": "einspannen",
+  "cat": "phrasal-verbs",
+  "ex": "I was roped in to help.",
+  "exde": "Ich wurde zum Helfen eingespannt.",
+  "form": "roped in"
+ },
+ {
+  "en": "to rough up",
+  "de": "zusammenschlagen",
+  "cat": "phrasal-verbs",
+  "ex": "He was roughed up by thugs.",
+  "exde": "Er wurde von Schlägern vermöbelt.",
+  "form": "roughed up"
+ },
+ {
+  "en": "to round off",
+  "de": "abrunden",
+  "cat": "phrasal-verbs",
+  "ex": "We rounded off the evening with coffee.",
+  "exde": "Wir rundeten den Abend mit Kaffee ab.",
+  "form": "rounded off"
+ },
+ {
+  "en": "to run by",
+  "de": "vorlegen",
+  "cat": "phrasal-verbs",
+  "ex": "Let me run it by my boss.",
+  "exde": "Ich lege es meinem Chef vor.",
+  "form": "run it by"
+ },
+ {
+  "en": "to run off",
+  "de": "ausdrucken, weglaufen",
+  "cat": "phrasal-verbs",
+  "ex": "Run off ten copies.",
+  "exde": "Druck zehn Kopien aus.",
+  "form": "Run off"
+ },
+ {
+  "en": "to run on",
+  "de": "betrieben werden",
+  "cat": "phrasal-verbs",
+  "ex": "The car runs on diesel.",
+  "exde": "Das Auto fährt mit Diesel.",
+  "form": "runs on"
+ },
+ {
+  "en": "to rustle up",
+  "de": "zaubern",
+  "cat": "phrasal-verbs",
+  "ex": "I'll rustle up some dinner.",
+  "exde": "Ich zaubere schnell ein Abendessen.",
+  "form": "rustle up"
+ },
+ {
+  "en": "to sail through",
+  "de": "spielend schaffen",
+  "cat": "phrasal-verbs",
+  "ex": "She sailed through the exam.",
+  "exde": "Sie bestand die Prüfung mit Leichtigkeit.",
+  "form": "sailed through"
+ },
+ {
+  "en": "to scale down",
+  "de": "verkleinern",
+  "cat": "phrasal-verbs",
+  "ex": "They scaled down the project.",
+  "exde": "Sie verkleinerten das Projekt.",
+  "form": "scaled down"
+ },
+ {
+  "en": "to scale up",
+  "de": "ausweiten",
+  "cat": "phrasal-verbs",
+  "ex": "We plan to scale up production.",
+  "exde": "Wir wollen die Produktion ausweiten.",
+  "form": "scale up"
+ },
+ {
+  "en": "to scare off",
+  "de": "verscheuchen",
+  "cat": "phrasal-verbs",
+  "ex": "The noise scared off the birds.",
+  "exde": "Der Lärm verscheuchte die Vögel.",
+  "form": "scared off"
+ },
+ {
+  "en": "to scoop up",
+  "de": "auflesen",
+  "cat": "phrasal-verbs",
+  "ex": "He scooped up the toys.",
+  "exde": "Er sammelte die Spielsachen ein.",
+  "form": "scooped up"
+ },
+ {
+  "en": "to scout around",
+  "de": "sich umsehen",
+  "cat": "phrasal-verbs",
+  "ex": "We scouted around for a hotel.",
+  "exde": "Wir sahen uns nach einem Hotel um.",
+  "form": "scouted around"
+ },
+ {
+  "en": "to screw up",
+  "de": "vermasseln",
+  "cat": "phrasal-verbs",
+  "ex": "I screwed up the presentation.",
+  "exde": "Ich habe die Präsentation vermasselt.",
+  "form": "screwed up"
+ },
+ {
+  "en": "to scrub up",
+  "de": "sich gründlich waschen",
+  "cat": "phrasal-verbs",
+  "ex": "The surgeon scrubbed up.",
+  "exde": "Der Chirurg wusch sich gründlich.",
+  "form": "scrubbed up"
+ },
+ {
+  "en": "to seal off",
+  "de": "abriegeln",
+  "cat": "phrasal-verbs",
+  "ex": "Police sealed off the area.",
+  "exde": "Die Polizei riegelte das Gebiet ab.",
+  "form": "sealed off"
+ },
+ {
+  "en": "to search out",
+  "de": "aufspüren",
+  "cat": "phrasal-verbs",
+  "ex": "She searched out old friends.",
+  "exde": "Sie suchte alte Freunde auf.",
+  "form": "searched out"
+ },
+ {
+  "en": "to see about",
+  "de": "sich kümmern um",
+  "cat": "phrasal-verbs",
+  "ex": "I'll see about a taxi.",
+  "exde": "Ich kümmere mich um ein Taxi.",
+  "form": "see about"
+ },
+ {
+  "en": "to see to",
+  "de": "sich kümmern um",
+  "cat": "phrasal-verbs",
+  "ex": "I'll see to the dinner.",
+  "exde": "Ich kümmere mich um das Essen.",
+  "form": "see to"
+ },
+ {
+  "en": "to seek out",
+  "de": "ausfindig machen",
+  "cat": "phrasal-verbs",
+  "ex": "He sought out the manager.",
+  "exde": "Er suchte den Manager auf.",
+  "form": "sought out"
+ },
+ {
+  "en": "to sell up",
+  "de": "alles verkaufen",
+  "cat": "phrasal-verbs",
+  "ex": "They sold up and moved abroad.",
+  "exde": "Sie verkauften alles und zogen ins Ausland.",
+  "form": "sold up"
+ },
+ {
+  "en": "to send back",
+  "de": "zurückschicken",
+  "cat": "phrasal-verbs",
+  "ex": "I sent back the shoes.",
+  "exde": "Ich habe die Schuhe zurückgeschickt.",
+  "form": "sent back"
+ },
+ {
+  "en": "to send for",
+  "de": "rufen lassen",
+  "cat": "phrasal-verbs",
+  "ex": "We sent for a doctor.",
+  "exde": "Wir ließen einen Arzt rufen.",
+  "form": "sent for"
+ },
+ {
+  "en": "to send up",
+  "de": "parodieren",
+  "cat": "phrasal-verbs",
+  "ex": "The show sends up politicians.",
+  "exde": "Die Show parodiert Politiker.",
+  "form": "sends up"
+ },
+ {
+  "en": "to set about",
+  "de": "sich machen an",
+  "cat": "phrasal-verbs",
+  "ex": "She set about cleaning the house.",
+  "exde": "Sie machte sich ans Putzen des Hauses.",
+  "form": "set about"
+ },
+ {
+  "en": "to set against",
+  "de": "gegeneinander aufbringen",
+  "cat": "phrasal-verbs",
+  "ex": "The war set brother against brother.",
+  "exde": "Der Krieg brachte Brüder gegeneinander auf.",
+  "form": "set brother against"
+ },
+ {
+  "en": "to set apart",
+  "de": "abheben",
+  "cat": "phrasal-verbs",
+  "ex": "Her talent sets her apart.",
+  "exde": "Ihr Talent hebt sie ab.",
+  "form": "sets her apart"
+ },
+ {
+  "en": "to shape up",
+  "de": "sich entwickeln",
+  "cat": "phrasal-verbs",
+  "ex": "Things are shaping up nicely.",
+  "exde": "Die Dinge entwickeln sich gut.",
+  "form": "shaping up"
+ },
+ {
+  "en": "to shell out",
+  "de": "hinblättern",
+  "cat": "phrasal-verbs",
+  "ex": "I shelled out £80 for tickets.",
+  "exde": "Ich blätterte 80 Pfund für Karten hin.",
+  "form": "shelled out"
+ },
+ {
+  "en": "to shine through",
+  "de": "durchscheinen",
+  "cat": "phrasal-verbs",
+  "ex": "Her kindness shines through.",
+  "exde": "Ihre Güte scheint durch.",
+  "form": "shines through"
+ },
+ {
+  "en": "to ship out",
+  "de": "verschicken",
+  "cat": "phrasal-verbs",
+  "ex": "They shipped out the orders.",
+  "exde": "Sie verschickten die Bestellungen.",
+  "form": "shipped out"
+ },
+ {
+  "en": "to shoot down",
+  "de": "abschießen",
+  "cat": "phrasal-verbs",
+  "ex": "The critics shot down the idea.",
+  "exde": "Die Kritiker erschossen die Idee im Keim.",
+  "form": "shot down"
+ },
+ {
+  "en": "to show around",
+  "de": "herumführen",
+  "cat": "phrasal-verbs",
+  "ex": "She showed us around the city.",
+  "exde": "Sie führte uns durch die Stadt.",
+  "form": "showed us around"
+ },
+ {
+  "en": "to shrug off",
+  "de": "abtun, wegstecken",
+  "cat": "phrasal-verbs",
+  "ex": "He shrugged off the injury.",
+  "exde": "Er steckte die Verletzung weg.",
+  "form": "shrugged off"
+ },
+ {
+  "en": "to shy away from",
+  "de": "zurückschrecken vor",
+  "cat": "phrasal-verbs",
+  "ex": "Don't shy away from hard questions.",
+  "exde": "Scheue nicht vor schwierigen Fragen zurück.",
+  "form": "shy away from"
+ },
+ {
+  "en": "to sign in",
+  "de": "sich anmelden",
+  "cat": "phrasal-verbs",
+  "ex": "Please sign in at the desk.",
+  "exde": "Bitte tragen Sie sich am Empfang ein.",
+  "form": "sign in"
+ },
+ {
+  "en": "to sign off",
+  "de": "abzeichnen",
+  "cat": "phrasal-verbs",
+  "ex": "The manager signed off the plan.",
+  "exde": "Der Manager zeichnete den Plan ab.",
+  "form": "signed off"
+ },
+ {
+  "en": "to sign out",
+  "de": "abmelden",
+  "cat": "phrasal-verbs",
+  "ex": "Remember to sign out.",
+  "exde": "Denk daran, dich abzumelden.",
+  "form": "sign out"
+ },
+ {
+  "en": "to simmer down",
+  "de": "sich beruhigen",
+  "cat": "phrasal-verbs",
+  "ex": "Simmer down, it's only a game.",
+  "exde": "Beruhig dich, es ist nur ein Spiel.",
+  "form": "Simmer down"
+ },
+ {
+  "en": "to single out",
+  "de": "herausgreifen",
+  "cat": "phrasal-verbs",
+  "ex": "She was singled out for praise.",
+  "exde": "Sie wurde lobend hervorgehoben.",
+  "form": "singled out"
+ },
+ {
+  "en": "to sink in",
+  "de": "ins Bewusstsein dringen",
+  "cat": "phrasal-verbs",
+  "ex": "It took a while to sink in.",
+  "exde": "Es dauerte, bis es ankam.",
+  "form": "sink in"
+ },
+ {
+  "en": "to sit back",
+  "de": "sich zurücklehnen",
+  "cat": "phrasal-verbs",
+  "ex": "Sit back and relax.",
+  "exde": "Lehn dich zurück und entspann dich.",
+  "form": "Sit back"
+ },
+ {
+  "en": "to sit in",
+  "de": "zuhören (Gast)",
+  "cat": "phrasal-verbs",
+  "ex": "Can I sit in on the meeting?",
+  "exde": "Darf ich bei dem Meeting zuhören?",
+  "form": "sit in"
+ },
+ {
+  "en": "to sit out",
+  "de": "aussetzen",
+  "cat": "phrasal-verbs",
+  "ex": "He sat out the second half.",
+  "exde": "Er setzte die zweite Halbzeit aus.",
+  "form": "sat out"
+ },
+ {
+  "en": "to sit through",
+  "de": "durchhalten",
+  "cat": "phrasal-verbs",
+  "ex": "I sat through a long speech.",
+  "exde": "Ich saß eine lange Rede ab.",
+  "form": "sat through"
+ },
+ {
+  "en": "to size up",
+  "de": "einschätzen",
+  "cat": "phrasal-verbs",
+  "ex": "He sized up the situation.",
+  "exde": "Er schätzte die Lage ein.",
+  "form": "sized up"
+ },
+ {
+  "en": "to skip over",
+  "de": "überspringen",
+  "cat": "phrasal-verbs",
+  "ex": "Skip over the boring parts.",
+  "exde": "Überspring die langweiligen Teile.",
+  "form": "Skip over"
+ },
+ {
+  "en": "to slack off",
+  "de": "nachlassen",
+  "cat": "phrasal-verbs",
+  "ex": "Don't slack off now.",
+  "exde": "Lass jetzt nicht nach.",
+  "form": "slack off"
+ },
+ {
+  "en": "to sleep over",
+  "de": "übernachten",
+  "cat": "phrasal-verbs",
+  "ex": "Can I sleep over at yours?",
+  "exde": "Kann ich bei dir übernachten?",
+  "form": "sleep over"
+ },
+ {
+  "en": "to slim down",
+  "de": "abnehmen",
+  "cat": "phrasal-verbs",
+  "ex": "He slimmed down for the wedding.",
+  "exde": "Er hat für die Hochzeit abgenommen.",
+  "form": "slimmed down"
+ },
+ {
+  "en": "to slip away",
+  "de": "sich davonstehlen",
+  "cat": "phrasal-verbs",
+  "ex": "She slipped away quietly.",
+  "exde": "Sie schlich sich leise davon.",
+  "form": "slipped away"
+ },
+ {
+  "en": "to smooth over",
+  "de": "glätten",
+  "cat": "phrasal-verbs",
+  "ex": "He tried to smooth over the quarrel.",
+  "exde": "Er versuchte, den Streit zu glätten.",
+  "form": "smooth over"
+ },
+ {
+  "en": "to snap up",
+  "de": "wegschnappen",
+  "cat": "phrasal-verbs",
+  "ex": "Customers snapped up the bargains.",
+  "exde": "Die Kunden schnappten sich die Schnäppchen.",
+  "form": "snapped up"
+ },
+ {
+  "en": "to sniff out",
+  "de": "aufspüren",
+  "cat": "phrasal-verbs",
+  "ex": "The dog sniffed out the drugs.",
+  "exde": "Der Hund spürte die Drogen auf.",
+  "form": "sniffed out"
+ },
+ {
+  "en": "to soak up",
+  "de": "aufsaugen",
+  "cat": "phrasal-verbs",
+  "ex": "They soaked up the sun.",
+  "exde": "Sie sogen die Sonne auf.",
+  "form": "soaked up"
+ },
+ {
+  "en": "to sort through",
+  "de": "durchsehen",
+  "cat": "phrasal-verbs",
+  "ex": "I sorted through the old boxes.",
+  "exde": "Ich sichtete die alten Kisten.",
+  "form": "sorted through"
+ },
+ {
+  "en": "to sound out",
+  "de": "vorfühlen",
+  "cat": "phrasal-verbs",
+  "ex": "I'll sound out the others.",
+  "exde": "Ich fühle bei den anderen vor.",
+  "form": "sound out"
+ },
+ {
+  "en": "to spell out",
+  "de": "genau erklären",
+  "cat": "phrasal-verbs",
+  "ex": "Let me spell it out for you.",
+  "exde": "Lass es mich dir genau erklären.",
+  "form": "spell it out"
+ },
+ {
+  "en": "to spin out",
+  "de": "in die Länge ziehen",
+  "cat": "phrasal-verbs",
+  "ex": "He spun out the story.",
+  "exde": "Er zog die Geschichte in die Länge.",
+  "form": "spun out"
+ },
+ {
+  "en": "to split off",
+  "de": "sich abspalten",
+  "cat": "phrasal-verbs",
+  "ex": "A small group split off.",
+  "exde": "Eine kleine Gruppe spaltete sich ab.",
+  "form": "split off"
+ },
+ {
+  "en": "to spring up",
+  "de": "aus dem Boden schießen",
+  "cat": "phrasal-verbs",
+  "ex": "New cafés spring up everywhere.",
+  "exde": "Überall schießen neue Cafés aus dem Boden.",
+  "form": "spring up"
+ },
+ {
+  "en": "to square up",
+  "de": "abrechnen",
+  "cat": "phrasal-verbs",
+  "ex": "Let's square up at the end.",
+  "exde": "Rechnen wir am Ende ab.",
+  "form": "square up"
+ },
+ {
+  "en": "to squeeze in",
+  "de": "reinquetschen",
+  "cat": "phrasal-verbs",
+  "ex": "I can squeeze you in at three.",
+  "exde": "Ich kann Sie um drei dazwischenschieben.",
+  "form": "squeeze you in"
+ },
+ {
+  "en": "to stamp out",
+  "de": "ausrotten",
+  "cat": "phrasal-verbs",
+  "ex": "They stamped out the disease.",
+  "exde": "Sie rotteten die Krankheit aus.",
+  "form": "stamped out"
+ },
+ {
+  "en": "to stand aside",
+  "de": "zur Seite treten",
+  "cat": "phrasal-verbs",
+  "ex": "He stood aside to let us pass.",
+  "exde": "Er trat zur Seite, um uns durchzulassen.",
+  "form": "stood aside"
+ },
+ {
+  "en": "to stand back",
+  "de": "zurücktreten",
+  "cat": "phrasal-verbs",
+  "ex": "Please stand back from the edge.",
+  "exde": "Bitte treten Sie vom Rand zurück.",
+  "form": "stand back"
+ },
+ {
+  "en": "to start off",
+  "de": "anfangen",
+  "cat": "phrasal-verbs",
+  "ex": "Let's start off with a quiz.",
+  "exde": "Fangen wir mit einem Quiz an.",
+  "form": "start off"
+ },
+ {
+  "en": "to start up",
+  "de": "gründen, starten",
+  "cat": "phrasal-verbs",
+  "ex": "She started up a business.",
+  "exde": "Sie gründete ein Unternehmen.",
+  "form": "started up"
+ },
+ {
+  "en": "to stave off",
+  "de": "abwenden",
+  "cat": "phrasal-verbs",
+  "ex": "He ate to stave off hunger.",
+  "exde": "Er aß, um den Hunger zu vertreiben.",
+  "form": "stave off"
+ },
+ {
+  "en": "to steer clear of",
+  "de": "meiden",
+  "cat": "phrasal-verbs",
+  "ex": "Steer clear of the city centre.",
+  "exde": "Meide die Innenstadt.",
+  "form": "Steer clear of"
+ },
+ {
+  "en": "to stem from",
+  "de": "herrühren von",
+  "cat": "phrasal-verbs",
+  "ex": "The problem stems from poor planning.",
+  "exde": "Das Problem rührt von schlechter Planung her.",
+  "form": "stems from"
+ },
+ {
+  "en": "to step aside",
+  "de": "Platz machen",
+  "cat": "phrasal-verbs",
+  "ex": "She stepped aside for a younger leader.",
+  "exde": "Sie machte für einen jüngeren Chef Platz.",
+  "form": "stepped aside"
+ },
+ {
+  "en": "to step up",
+  "de": "verstärken",
+  "cat": "phrasal-verbs",
+  "ex": "They stepped up security.",
+  "exde": "Sie verschärften die Sicherheit.",
+  "form": "stepped up"
+ },
+ {
+  "en": "to stir up",
+  "de": "schüren",
+  "cat": "phrasal-verbs",
+  "ex": "He stirred up trouble.",
+  "exde": "Er schürte Ärger.",
+  "form": "stirred up"
+ },
+ {
+  "en": "to stop by",
+  "de": "vorbeischauen",
+  "cat": "phrasal-verbs",
+  "ex": "Stop by any time.",
+  "exde": "Komm jederzeit vorbei.",
+  "form": "Stop by"
+ },
+ {
+  "en": "to stop off",
+  "de": "Zwischenstopp machen",
+  "cat": "phrasal-verbs",
+  "ex": "We stopped off in Paris.",
+  "exde": "Wir machten in Paris Zwischenstopp.",
+  "form": "stopped off"
+ },
+ {
+  "en": "to strap in",
+  "de": "anschnallen",
+  "cat": "phrasal-verbs",
+  "ex": "Strap in, we're taking off.",
+  "exde": "Schnall dich an, wir starten.",
+  "form": "Strap in"
+ },
+ {
+  "en": "to strike back",
+  "de": "zurückschlagen",
+  "cat": "phrasal-verbs",
+  "ex": "The team struck back with a goal.",
+  "exde": "Die Mannschaft schlug mit einem Tor zurück.",
+  "form": "struck back"
+ },
+ {
+  "en": "to strike down",
+  "de": "kippen (Gesetz)",
+  "cat": "phrasal-verbs",
+  "ex": "The court struck down the law.",
+  "exde": "Das Gericht kippte das Gesetz.",
+  "form": "struck down"
+ },
+ {
+  "en": "to strip off",
+  "de": "ausziehen",
+  "cat": "phrasal-verbs",
+  "ex": "He stripped off his wet clothes.",
+  "exde": "Er zog seine nassen Sachen aus.",
+  "form": "stripped off"
+ },
+ {
+  "en": "to stub out",
+  "de": "ausdrücken",
+  "cat": "phrasal-verbs",
+  "ex": "He stubbed out his cigarette.",
+  "exde": "Er drückte seine Zigarette aus.",
+  "form": "stubbed out"
+ },
+ {
+  "en": "to suck up to",
+  "de": "sich einschmeicheln bei",
+  "cat": "phrasal-verbs",
+  "ex": "She's always sucking up to the boss.",
+  "exde": "Sie schleimt sich ständig beim Chef ein.",
+  "form": "sucking up to"
+ },
+ {
+  "en": "to swear by",
+  "de": "schwören auf",
+  "cat": "phrasal-verbs",
+  "ex": "I swear by this cream.",
+  "exde": "Ich schwöre auf diese Creme.",
+  "form": "swear by"
+ },
+ {
+  "en": "to sweep up",
+  "de": "zusammenfegen",
+  "cat": "phrasal-verbs",
+  "ex": "Sweep up the leaves.",
+  "exde": "Fege das Laub zusammen.",
+  "form": "Sweep up"
+ },
+ {
+  "en": "to swing by",
+  "de": "vorbeischauen",
+  "cat": "phrasal-verbs",
+  "ex": "I'll swing by later.",
+  "exde": "Ich schaue später vorbei.",
+  "form": "swing by"
+ },
+ {
+  "en": "to tag along",
+  "de": "mitkommen",
+  "cat": "phrasal-verbs",
+  "ex": "Can I tag along?",
+  "exde": "Darf ich mitkommen?",
+  "form": "tag along"
+ },
+ {
+  "en": "to tail off",
+  "de": "nachlassen",
+  "cat": "phrasal-verbs",
+  "ex": "Sales tailed off in winter.",
+  "exde": "Die Verkäufe gingen im Winter zurück.",
+  "form": "tailed off"
+ },
+ {
+  "en": "to tap into",
+  "de": "erschließen",
+  "cat": "phrasal-verbs",
+  "ex": "The firm tapped into a new market.",
+  "exde": "Die Firma erschloss einen neuen Markt.",
+  "form": "tapped into"
+ },
+ {
+  "en": "to tear apart",
+  "de": "zerreißen",
+  "cat": "phrasal-verbs",
+  "ex": "The scandal tore the family apart.",
+  "exde": "Der Skandal riss die Familie auseinander.",
+  "form": "tore the family apart"
+ },
+ {
+  "en": "to tee off",
+  "de": "abschlagen",
+  "cat": "phrasal-verbs",
+  "ex": "They teed off at nine.",
+  "exde": "Sie schlugen um neun ab.",
+  "form": "teed off"
+ },
+ {
+  "en": "to tell on",
+  "de": "verpetzen",
+  "cat": "phrasal-verbs",
+  "ex": "Don't tell on me!",
+  "exde": "Verpetz mich nicht!",
+  "form": "tell on"
+ },
+ {
+  "en": "to think through",
+  "de": "durchdenken",
+  "cat": "phrasal-verbs",
+  "ex": "Think it through before you decide.",
+  "exde": "Denk es gründlich durch, bevor du dich entscheidest.",
+  "form": "Think it through"
+ },
+ {
+  "en": "to think up",
+  "de": "sich ausdenken",
+  "cat": "phrasal-verbs",
+  "ex": "She thought up a clever excuse.",
+  "exde": "Sie dachte sich eine clevere Ausrede aus.",
+  "form": "thought up"
+ },
+ {
+  "en": "to thrash out",
+  "de": "ausdiskutieren",
+  "cat": "phrasal-verbs",
+  "ex": "They thrashed out a deal.",
+  "exde": "Sie handelten eine Einigung aus.",
+  "form": "thrashed out"
+ },
+ {
+  "en": "to throw together",
+  "de": "zusammenschustern",
+  "cat": "phrasal-verbs",
+  "ex": "I threw together a salad.",
+  "exde": "Ich habe schnell einen Salat zusammengeworfen.",
+  "form": "threw together"
+ },
+ {
+  "en": "to tick off",
+  "de": "abhaken",
+  "cat": "phrasal-verbs",
+  "ex": "He ticked off the items.",
+  "exde": "Er hakte die Punkte ab.",
+  "form": "ticked off"
+ },
+ {
+  "en": "to tide over",
+  "de": "über die Runden helfen",
+  "cat": "phrasal-verbs",
+  "ex": "This will tide us over until Friday.",
+  "exde": "Das hilft uns bis Freitag über die Runden.",
+  "form": "tide us over"
+ },
+ {
+  "en": "to tie up",
+  "de": "festbinden, beschäftigen",
+  "cat": "phrasal-verbs",
+  "ex": "He's tied up in a meeting.",
+  "exde": "Er ist in einem Meeting beschäftigt.",
+  "form": "tied up"
+ },
+ {
+  "en": "to tighten up",
+  "de": "verschärfen",
+  "cat": "phrasal-verbs",
+  "ex": "They tightened up the rules.",
+  "exde": "Sie verschärften die Regeln.",
+  "form": "tightened up"
+ },
+ {
+  "en": "to tone down",
+  "de": "abschwächen",
+  "cat": "phrasal-verbs",
+  "ex": "Tone down your language.",
+  "exde": "Mäßige deine Ausdrucksweise.",
+  "form": "Tone down"
+ },
+ {
+  "en": "to tot up",
+  "de": "zusammenzählen",
+  "cat": "phrasal-verbs",
+  "ex": "He totted up the bill.",
+  "exde": "Er zählte die Rechnung zusammen.",
+  "form": "totted up"
+ },
+ {
+  "en": "to tough out",
+  "de": "durchstehen",
+  "cat": "phrasal-verbs",
+  "ex": "She toughed out the winter.",
+  "exde": "Sie stand den Winter durch.",
+  "form": "toughed out"
+ },
+ {
+  "en": "to toy with",
+  "de": "spielen mit (Gedanke)",
+  "cat": "phrasal-verbs",
+  "ex": "I'm toying with the idea of moving.",
+  "exde": "Ich spiele mit dem Gedanken umzuziehen.",
+  "form": "toying with"
+ },
+ {
+  "en": "to trail off",
+  "de": "verstummen",
+  "cat": "phrasal-verbs",
+  "ex": "Her voice trailed off.",
+  "exde": "Ihre Stimme verklang.",
+  "form": "trailed off"
+ },
+ {
+  "en": "to trot out",
+  "de": "herunterbeten",
+  "cat": "phrasal-verbs",
+  "ex": "He trotted out the same excuse.",
+  "exde": "Er brachte dieselbe Ausrede wieder vor.",
+  "form": "trotted out"
+ },
+ {
+  "en": "to tuck in",
+  "de": "zudecken",
+  "cat": "phrasal-verbs",
+  "ex": "She tucked in the children.",
+  "exde": "Sie deckte die Kinder zu.",
+  "form": "tucked in"
+ },
+ {
+  "en": "to turn back",
+  "de": "umkehren",
+  "cat": "phrasal-verbs",
+  "ex": "We had to turn back.",
+  "exde": "Wir mussten umkehren.",
+  "form": "turn back"
+ },
+ {
+  "en": "to turn in",
+  "de": "ins Bett gehen",
+  "cat": "phrasal-verbs",
+  "ex": "I'll turn in early tonight.",
+  "exde": "Ich gehe heute früh schlafen.",
+  "form": "turn in"
+ },
+ {
+  "en": "to turn to",
+  "de": "sich wenden an",
+  "cat": "phrasal-verbs",
+  "ex": "Who can I turn to for help?",
+  "exde": "An wen kann ich mich um Hilfe wenden?",
+  "form": "turn to"
+ },
+ {
+  "en": "to type up",
+  "de": "abtippen",
+  "cat": "phrasal-verbs",
+  "ex": "Please type up the notes.",
+  "exde": "Bitte tippe die Notizen ab.",
+  "form": "type up"
+ },
+ {
+  "en": "to usher in",
+  "de": "einläuten",
+  "cat": "phrasal-verbs",
+  "ex": "The invention ushered in a new era.",
+  "exde": "Die Erfindung läutete eine neue Ära ein.",
+  "form": "ushered in"
+ },
+ {
+  "en": "to vouch for",
+  "de": "bürgen für",
+  "cat": "phrasal-verbs",
+  "ex": "I can vouch for her honesty.",
+  "exde": "Ich kann für ihre Ehrlichkeit bürgen.",
+  "form": "vouch for"
+ },
+ {
+  "en": "to wade through",
+  "de": "sich durcharbeiten",
+  "cat": "phrasal-verbs",
+  "ex": "I waded through the paperwork.",
+  "exde": "Ich kämpfte mich durch den Papierkram.",
+  "form": "waded through"
+ },
+ {
+  "en": "to wake up to",
+  "de": "sich bewusst werden",
+  "cat": "phrasal-verbs",
+  "ex": "People are waking up to the danger.",
+  "exde": "Die Leute erkennen allmählich die Gefahr.",
+  "form": "waking up to"
+ },
+ {
+  "en": "to walk off",
+  "de": "weggehen",
+  "cat": "phrasal-verbs",
+  "ex": "He walked off in anger.",
+  "exde": "Er ging wütend weg.",
+  "form": "walked off"
+ },
+ {
+  "en": "to walk through",
+  "de": "durchgehen",
+  "cat": "phrasal-verbs",
+  "ex": "Let me walk you through the steps.",
+  "exde": "Ich führe dich Schritt für Schritt durch.",
+  "form": "walk you through"
+ },
+ {
+  "en": "to ward off",
+  "de": "abwehren",
+  "cat": "phrasal-verbs",
+  "ex": "Garlic wards off vampires.",
+  "exde": "Knoblauch hält Vampire fern.",
+  "form": "wards off"
+ },
+ {
+  "en": "to warm to",
+  "de": "warm werden mit",
+  "cat": "phrasal-verbs",
+  "ex": "I slowly warmed to the idea.",
+  "exde": "Ich freundete mich langsam mit der Idee an.",
+  "form": "warmed to"
+ },
+ {
+  "en": "to wash away",
+  "de": "wegspülen",
+  "cat": "phrasal-verbs",
+  "ex": "The flood washed away the bridge.",
+  "exde": "Die Flut spülte die Brücke weg.",
+  "form": "washed away"
+ },
+ {
+  "en": "to water down",
+  "de": "verwässern",
+  "cat": "phrasal-verbs",
+  "ex": "They watered down the proposal.",
+  "exde": "Sie verwässerten den Vorschlag.",
+  "form": "watered down"
+ },
+ {
+  "en": "to wave off",
+  "de": "zum Abschied nachwinken",
+  "cat": "phrasal-verbs",
+  "ex": "We waved off the train.",
+  "exde": "Wir winkten dem Zug nach.",
+  "form": "waved off"
+ },
+ {
+  "en": "to wear down",
+  "de": "zermürben",
+  "cat": "phrasal-verbs",
+  "ex": "Constant noise wears you down.",
+  "exde": "Ständiger Lärm zermürbt einen.",
+  "form": "wears you down"
+ },
+ {
+  "en": "to weed out",
+  "de": "aussortieren",
+  "cat": "phrasal-verbs",
+  "ex": "They weeded out the weak candidates.",
+  "exde": "Sie sortierten die schwachen Bewerber aus.",
+  "form": "weeded out"
+ },
+ {
+  "en": "to weigh down",
+  "de": "belasten",
+  "cat": "phrasal-verbs",
+  "ex": "Worries weighed him down.",
+  "exde": "Sorgen belasteten ihn.",
+  "form": "weighed him down"
+ },
+ {
+  "en": "to weigh in",
+  "de": "sich einmischen",
+  "cat": "phrasal-verbs",
+  "ex": "Experts weighed in on the debate.",
+  "exde": "Experten mischten sich in die Debatte ein.",
+  "form": "weighed in"
+ },
+ {
+  "en": "to whip up",
+  "de": "zaubern",
+  "cat": "phrasal-verbs",
+  "ex": "She whipped up a quick lunch.",
+  "exde": "Sie zauberte ein schnelles Mittagessen.",
+  "form": "whipped up"
+ },
+ {
+  "en": "to whittle down",
+  "de": "reduzieren",
+  "cat": "phrasal-verbs",
+  "ex": "They whittled down the list.",
+  "exde": "Sie reduzierten die Liste.",
+  "form": "whittled down"
+ },
+ {
+  "en": "to wipe up",
+  "de": "aufwischen",
+  "cat": "phrasal-verbs",
+  "ex": "Wipe up the spill.",
+  "exde": "Wisch das Verschüttete auf.",
+  "form": "Wipe up"
+ },
+ {
+  "en": "to wise up",
+  "de": "vernünftig werden",
+  "cat": "phrasal-verbs",
+  "ex": "It's time you wised up.",
+  "exde": "Es wird Zeit, dass du vernünftig wirst.",
+  "form": "wised up"
+ },
+ {
+  "en": "to wolf down",
+  "de": "verschlingen",
+  "cat": "phrasal-verbs",
+  "ex": "He wolfed down his lunch.",
+  "exde": "Er schlang sein Mittagessen hinunter.",
+  "form": "wolfed down"
+ },
+ {
+  "en": "to work around",
+  "de": "umgehen",
+  "cat": "phrasal-verbs",
+  "ex": "We found a way to work around the problem.",
+  "exde": "Wir fanden einen Weg, das Problem zu umgehen.",
+  "form": "work around"
+ },
+ {
+  "en": "to work in",
+  "de": "einbauen",
+  "cat": "phrasal-verbs",
+  "ex": "I worked in a few jokes.",
+  "exde": "Ich habe ein paar Witze eingebaut.",
+  "form": "worked in"
+ },
+ {
+  "en": "to work through",
+  "de": "durcharbeiten",
+  "cat": "phrasal-verbs",
+  "ex": "We worked through the problem.",
+  "exde": "Wir arbeiteten das Problem durch.",
+  "form": "worked through"
+ },
+ {
+  "en": "to write in",
+  "de": "einsenden",
+  "cat": "phrasal-verbs",
+  "ex": "Listeners wrote in with questions.",
+  "exde": "Hörer schrieben mit Fragen ein.",
+  "form": "wrote in"
+ },
+ {
+  "en": "to write back",
+  "de": "zurückschreiben",
+  "cat": "phrasal-verbs",
+  "ex": "Please write back soon.",
+  "exde": "Schreib bald zurück.",
+  "form": "write back"
+ },
+ {
+  "en": "to wrestle with",
+  "de": "ringen mit",
+  "cat": "phrasal-verbs",
+  "ex": "He wrestled with the decision.",
+  "exde": "Er rang mit der Entscheidung.",
+  "form": "wrestled with"
+ },
+ {
+  "en": "to zero in on",
+  "de": "sich konzentrieren auf",
+  "cat": "phrasal-verbs",
+  "ex": "Let's zero in on the main issue.",
+  "exde": "Konzentrieren wir uns auf das Hauptproblem.",
+  "form": "zero in on"
+ },
+ {
+  "en": "to zip up",
+  "de": "zumachen (Reißverschluss)",
+  "cat": "phrasal-verbs",
+  "ex": "Zip up your jacket.",
+  "exde": "Mach deine Jacke zu.",
+  "form": "Zip up"
+ },
+ {
+  "en": "to zoom out",
+  "de": "herauszoomen",
+  "cat": "phrasal-verbs",
+  "ex": "Zoom out to see the whole map.",
+  "exde": "Zoome heraus, um die ganze Karte zu sehen.",
+  "form": "Zoom out"
  }
 ]

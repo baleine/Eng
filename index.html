@@ -4,46 +4,58 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Words – Englisch und Deutsch lernen</title>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff7ee;--card:#fff;--ink:#2d2a36;--mute:#716c7d;--line:#f1e3d3;--acc:#ff7a59;--acc2:#ffb347;--en:#2a6fdb;--de:#13806f;--sh:0 6px 20px #b9835a22}
-:root[data-theme=dark]{--bg:#16151c;--card:#24222e;--ink:#f4f1f8;--mute:#a8a2b6;--line:#363341;--acc:#ff8a6b;--acc2:#ffb86b;--en:#7fb2ff;--de:#5ad6c2;--sh:0 6px 20px #0006;color-scheme:dark}
-@media(prefers-color-scheme:dark){:root:not([data-theme]){--bg:#16151c;--card:#24222e;--ink:#f4f1f8;--mute:#a8a2b6;--line:#363341;--acc:#ff8a6b;--acc2:#ffb86b;--en:#7fb2ff;--de:#5ad6c2;--sh:0 6px 20px #0006;color-scheme:dark}}
+:root{--bg:#f5f6f7;--card:#fff;--ink:#1d2d3e;--mute:#556b82;--line:#d5dadd;--field:#758ca4;--hover:#eaecee;--acc:#0070f2;--acc2:#0064d9;--onacc:#fff;--en:#0070f2;--de:#188918;--ok:#188918;--bad:#d20a0a;--okbg:#f5fae5;--badbg:#ffeaf4;--sh:0 0 0 1px #d5dadd,0 2px 6px #5b738b24}
+:root[data-theme=dark]{--bg:#12171c;--card:#1d232a;--ink:#eaecee;--mute:#9fb1c3;--line:#38444f;--field:#8396a8;--hover:#2a333d;--acc:#4db1ff;--acc2:#7dc5ff;--onacc:#12171c;--en:#4db1ff;--de:#5dc122;--ok:#5dc122;--bad:#ff6b81;--okbg:#1f2e1a;--badbg:#38202a;--sh:0 0 0 1px #38444f,0 2px 6px #0006;color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){--bg:#12171c;--card:#1d232a;--ink:#eaecee;--mute:#9fb1c3;--line:#38444f;--field:#8396a8;--hover:#2a333d;--acc:#4db1ff;--acc2:#7dc5ff;--onacc:#12171c;--en:#4db1ff;--de:#5dc122;--ok:#5dc122;--bad:#ff6b81;--okbg:#1f2e1a;--badbg:#38202a;--sh:0 0 0 1px #38444f,0 2px 6px #0006;color-scheme:dark}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;transition:background .2s,color .2s}
-header,main{max-width:720px;margin:auto;padding:14px 16px}
-.top{display:flex;justify-content:space-between;align-items:center}
-h1{margin:0;font-size:2.1rem;font-weight:800;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-nav{display:flex;gap:6px;overflow-x:auto;padding:5px;background:var(--card);border-radius:999px;box-shadow:var(--sh);margin:12px 0;scrollbar-width:none}
-nav button{background:transparent;border:0;box-shadow:none;white-space:nowrap}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "72","72full",-apple-system,"Segoe UI",Arial,Helvetica,sans-serif}
+.shell{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;height:48px;padding:0 16px;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 2px 4px #0000000d}
+.shell h1{margin:0;font-size:1rem;font-weight:700;display:flex;align-items:center;gap:10px}
+.shell h1:before{content:"W";display:grid;place-items:center;width:28px;height:28px;border-radius:6px;background:var(--acc);color:var(--onacc);font-size:.9rem}
+.shell small{display:inline}.sp{flex:1}
+#theme{border-color:transparent}
+.tabs{background:var(--card);border-bottom:1px solid var(--line)}
+nav{display:flex;max-width:928px;width:calc(100% - 32px);margin:auto;overflow-x:auto;scrollbar-width:none}
+nav button{background:transparent;border:0;border-bottom:3px solid transparent;border-radius:0;height:44px;padding:0 14px;color:var(--mute);white-space:nowrap}
+nav button.on{background:transparent;color:var(--acc);border-bottom-color:var(--acc)}
+nav button.on:hover:not(:disabled){background:var(--hover)}
+.filters{max-width:928px;width:calc(100% - 32px);margin:12px auto 0;display:flex;gap:8px;flex-wrap:wrap}
+main{max-width:928px;width:calc(100% - 32px);margin:12px auto 24px;padding:16px 24px;background:var(--card);border-radius:12px;box-shadow:var(--sh)}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
-button,input,textarea,select{font:inherit;color:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:9px 16px;transition:transform .1s,box-shadow .15s}
-button{cursor:pointer;font-weight:700;box-shadow:var(--sh)}
-button:hover:not(:disabled){transform:translateY(-1px)}
-button:active:not(:disabled){transform:scale(.97)}
-button:disabled{opacity:.45;cursor:default}
-button.on{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#2a1710;border-color:transparent}
-button:focus-visible,input:focus,textarea:focus,select:focus{outline:3px solid var(--acc2);outline-offset:2px}
-input,textarea,select{border-radius:14px;flex:1;min-width:0}
+button,input,textarea,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--field);border-radius:8px;padding:0 12px;min-height:36px}
+button{cursor:pointer;font-weight:600;color:var(--acc);border-color:var(--line);transition:background .15s}
+button:hover:not(:disabled){background:var(--hover)}
+button:disabled{opacity:.4;cursor:default}
+button.on{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+button.on:hover:not(:disabled){background:var(--acc2)}
+button:focus-visible,input:focus,textarea:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
+input,textarea,select{flex:1;min-width:0}
 select{flex:none}
-textarea{width:100%;min-height:110px}
-button[data-a]{border-radius:16px;text-align:left}
-.flash{width:100%;min-height:280px;font-size:clamp(1.7rem,7vw,2.7rem);font-weight:800;border:0;border-bottom:8px solid currentColor;border-radius:28px;padding:28px;background:var(--card);box-shadow:var(--sh);overflow-wrap:anywhere}
+textarea{width:100%;min-height:110px;padding:8px 12px}
+button[data-a]{width:100%;text-align:left;color:var(--ink);font-weight:400}
+button[data-a]:disabled{opacity:.75}
+.flash{width:100%;min-height:240px;font-size:clamp(1.5rem,6vw,2.2rem);font-weight:400;border:1px solid var(--line);border-top:4px solid currentColor;border-radius:12px;padding:28px;background:var(--bg);overflow-wrap:anywhere}
 .en{color:var(--en)}.de{color:var(--de)}
-small{display:block;color:var(--mute);font-size:.9rem;font-weight:600}
-.item{display:grid;grid-template-columns:1fr 1fr auto auto;gap:8px;align-items:center;background:var(--card);padding:10px 14px;border-radius:16px;margin:8px 0;box-shadow:var(--sh)}
-.item button{padding:4px 10px;box-shadow:none}
-progress{width:100%;height:14px;accent-color:var(--acc)}
-h2,h3{margin:.8em 0 .4em}
-@media(max-width:480px){.item{grid-template-columns:1fr auto auto}.item span:nth-child(2){grid-column:1/-1;order:3}}
+small{display:block;color:var(--mute);font-size:.85rem;font-weight:400}
+h2{margin:.2em 0 .4em;font-size:1.5rem;font-weight:400}
+h3{margin:1.4em 0 .4em;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.strip{padding:8px 12px;border-radius:8px;border-left:4px solid;margin:12px 0}
+.strip.ok{background:var(--okbg);border-color:var(--ok)}
+.strip.bad{background:var(--badbg);border-color:var(--bad)}
+.item{display:grid;grid-template-columns:1fr 1fr auto auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.item button{min-height:32px;padding:0 10px}
+progress{appearance:none;-webkit-appearance:none;width:100%;height:8px;border:0;border-radius:4px;background:var(--line);overflow:hidden}
+progress::-webkit-progress-bar{background:var(--line)}
+progress::-webkit-progress-value{background:var(--acc);border-radius:4px}
+progress::-moz-progress-bar{background:var(--acc);border-radius:4px}
+@media(max-width:480px){main{padding:12px 16px}nav button{padding:0 10px}.shell small{display:none}.item{grid-template-columns:1fr auto auto}.item span:nth-child(2){grid-column:1/-1;order:3}}
 </style>
 </head>
 <body>
-<header>
-<div class="top"><h1>Words</h1><button id="theme" aria-label="Hell oder dunkel wechseln"></button></div>
-<nav id="nav"></nav>
-<div class="row"><button id="dir"></button><select id="cat" aria-label="Kategorie"></select></div>
-</header>
+<header class="shell"><h1>Words</h1><small>Englisch · Deutsch</small><span class="sp"></span><button id="theme" aria-label="Hell oder dunkel wechseln"></button></header>
+<div class="tabs"><nav id="nav"></nav></div>
+<div class="filters"><button id="dir"></button><select id="cat" aria-label="Kategorie"></select></div>
 <main id="main" aria-live="polite"></main>
 <script>
 (function(){const r=document.documentElement;let t=null;try{t=localStorage.getItem('theme')}catch(e){}
@@ -196,7 +208,7 @@ function render(){
     if(!cur.opts||cur.dir!==S.rev){const others=shuffle([...new Set(S.words.filter(w=>w.cat===cur.cat).map(w=>sides(w)[1]).filter(x=>x!==a))]).slice(0,3);Object.defineProperties(cur,{opts:{value:shuffle([a,...others]),writable:true,configurable:true},dir:{value:S.rev,writable:true,configurable:true}})}
     h+=cur.opts.map(o=>`<div class="row"><button style="flex:1" data-a="${esc(o)}" ${msg?'disabled':''}>${esc(o)}</button></div>`).join('');
    }else h+=`<div class="row"><input id="ans" aria-label="Antwort" placeholder="${view==='Lücke'?'Fehlendes Wort':'Übersetzung eintippen'}" autocomplete="off" ${msg?'disabled':''}><button id="check" ${msg?'disabled':''}>Prüfen</button></div>`;
-   h+=msg?`<p><b>${esc(msg)}</b></p>${example(cur)}${speakBtn(cur.ex||cur.en,'en')} <button class="on" id="nx">Weiter</button>`:'';
+   h+=msg?`<p class="strip ${/^Richtig/.test(msg)?'ok':'bad'}"><b>${esc(msg)}</b></p>${example(cur)}${speakBtn(cur.ex||cur.en,'en')} <button class="on" id="nx">Weiter</button>`:'';
   }
  }
  if(view==='Karten'||view==='Heute')h=bar()+h;
