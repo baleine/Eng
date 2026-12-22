@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Words – Englisch und Deutsch lernen</title>
 <style>
-:root{--bg:#f5f6f7;--card:#fff;--ink:#1d2d3e;--mute:#556b82;--line:#d5dadd;--field:#758ca4;--hover:#eaecee;--acc:#0070f2;--acc2:#0064d9;--onacc:#fff;--en:#0070f2;--de:#188918;--ok:#188918;--bad:#d20a0a;--okbg:#f5fae5;--badbg:#ffeaf4;--sh:0 0 0 1px #d5dadd,0 2px 6px #5b738b24}
-:root[data-theme=dark]{--bg:#12171c;--card:#1d232a;--ink:#eaecee;--mute:#9fb1c3;--line:#38444f;--field:#8396a8;--hover:#2a333d;--acc:#4db1ff;--acc2:#7dc5ff;--onacc:#12171c;--en:#4db1ff;--de:#5dc122;--ok:#5dc122;--bad:#ff6b81;--okbg:#1f2e1a;--badbg:#38202a;--sh:0 0 0 1px #38444f,0 2px 6px #0006;color-scheme:dark}
-@media(prefers-color-scheme:dark){:root:not([data-theme]){--bg:#12171c;--card:#1d232a;--ink:#eaecee;--mute:#9fb1c3;--line:#38444f;--field:#8396a8;--hover:#2a333d;--acc:#4db1ff;--acc2:#7dc5ff;--onacc:#12171c;--en:#4db1ff;--de:#5dc122;--ok:#5dc122;--bad:#ff6b81;--okbg:#1f2e1a;--badbg:#38202a;--sh:0 0 0 1px #38444f,0 2px 6px #0006;color-scheme:dark}}
+:root{--bg:#f5f6f7;--card:#fff;--ink:#1d2d3e;--mute:#556b82;--line:#d5dadd;--field:#758ca4;--hover:#eaecee;--sel:#ebf8ff;--acc:#0070f2;--acc2:#0064d9;--onacc:#fff;--en:#0070f2;--de:#188918;--ok:#188918;--bad:#d20a0a;--okbg:#f5fae5;--badbg:#ffeaf4;--sh:0 0 0 1px #d5dadd,0 2px 6px #5b738b24}
+:root[data-theme=dark]{--bg:#12171c;--card:#1d232a;--ink:#eaecee;--mute:#9fb1c3;--line:#38444f;--field:#8396a8;--hover:#2a333d;--sel:#1f3447;--acc:#4db1ff;--acc2:#7dc5ff;--onacc:#12171c;--en:#4db1ff;--de:#5dc122;--ok:#5dc122;--bad:#ff6b81;--okbg:#1f2e1a;--badbg:#38202a;--sh:0 0 0 1px #38444f,0 2px 6px #0006;color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){--bg:#12171c;--card:#1d232a;--ink:#eaecee;--mute:#9fb1c3;--line:#38444f;--field:#8396a8;--hover:#2a333d;--sel:#1f3447;--acc:#4db1ff;--acc2:#7dc5ff;--onacc:#12171c;--en:#4db1ff;--de:#5dc122;--ok:#5dc122;--bad:#ff6b81;--okbg:#1f2e1a;--badbg:#38202a;--sh:0 0 0 1px #38444f,0 2px 6px #0006;color-scheme:dark}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "72","72full",-apple-system,"Segoe UI",Arial,Helvetica,sans-serif}
 .shell{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;height:48px;padding:0 16px;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 2px 4px #0000000d}
@@ -49,6 +49,26 @@ progress{appearance:none;-webkit-appearance:none;width:100%;height:8px;border:0;
 progress::-webkit-progress-bar{background:var(--line)}
 progress::-webkit-progress-value{background:var(--acc);border-radius:4px}
 progress::-moz-progress-bar{background:var(--acc);border-radius:4px}
+.home{background:none;box-shadow:none;padding:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.tile{display:flex;flex-direction:column;gap:8px;min-height:150px;padding:16px;background:var(--card);border-radius:16px;box-shadow:var(--sh)}
+.tile.wide{grid-column:span 2}.tile.full{margin-top:16px;min-height:0}
+.tile h4{margin:0;font-size:.95rem;font-weight:600;color:var(--mute)}
+.tile button.on{align-self:flex-start;margin-top:auto}
+.kpi{font-size:2.6rem;font-weight:300;line-height:1.1}.kpi span{font-size:1rem;color:var(--mute)}
+.chart{display:flex;gap:8px;align-items:flex-end}
+.col{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:.85rem;color:var(--mute)}
+.col b{color:var(--ink);font-weight:600}.col i{display:block;width:100%;max-width:40px;background:var(--acc);border-radius:4px 4px 0 0}
+@media(min-width:1000px){
+body{display:grid;grid-template-columns:220px minmax(0,1fr);grid-template-rows:48px auto 1fr;align-items:start}
+.shell{grid-column:1/-1}
+.tabs{grid-column:1;grid-row:2/4;position:sticky;top:48px;height:calc(100vh - 48px);padding:12px 8px;border-bottom:0;border-right:1px solid var(--line)}
+nav{display:flex;flex-direction:column;gap:2px;width:auto;max-width:none;margin:0;overflow:visible}
+nav button{height:40px;border:0;border-radius:8px;text-align:left;padding:0 12px;color:var(--ink)}
+nav button.on{background:var(--sel);color:var(--acc)}
+.filters{grid-column:2;grid-row:2;margin-top:16px}
+main{grid-column:2;grid-row:3}}
+@media(max-width:560px){.tile.wide{grid-column:auto}}
 @media(max-width:480px){main{padding:12px 16px}nav button{padding:0 10px}.shell small{display:none}.item{grid-template-columns:1fr auto auto}.item span:nth-child(2){grid-column:1/-1;order:3}}
 </style>
 </head>
@@ -188,10 +208,7 @@ function render(){
  const p=pool();let h='';
  if(view==='Heute'){
   const known=p.filter(w=>w.box>=3).length;
-  h=`<h2>${due().length} Karten sind fällig</h2><p>Ohne Kategorieauswahl kommen pro Tag höchstens 20 neue dazu.</p><button class="on" data-go="Karten">Jetzt lernen</button>
-  <p>${known} von ${p.length} sicher gelernt</p><progress max="${p.length||1}" value="${known}"></progress>
-  <p>Lerntage in Folge: ${streak()}<br>Antworten heute: ${S.days[today()]||0}</p>
-  <h3>Letzte 7 Tage</h3>`+[6,5,4,3,2,1,0].map(i=>{const t=Date.now()-i*DAY,n=S.days[today(t)]||0;return`<div class="row"><span style="width:2.5em">${new Date(t).toLocaleDateString('de',{weekday:'short'})}</span><progress style="flex:1;width:auto" max="50" value="${n}"></progress><span>${n}</span></div>`}).join('');
+  h=`<h2>Übersicht</h2><div class="tiles"><div class="tile wide"><h4>Fällige Karten</h4><div class="kpi">${due().length}</div><small>Ohne Kategorieauswahl kommen pro Tag höchstens 20 neue dazu.</small><button class="on" data-go="Karten">Jetzt lernen</button></div><div class="tile"><h4>Sicher gelernt</h4><div class="kpi">${known}<span> / ${p.length}</span></div><progress max="${p.length||1}" value="${known}"></progress></div><div class="tile"><h4>Lerntage in Folge</h4><div class="kpi">${streak()}</div></div><div class="tile"><h4>Antworten heute</h4><div class="kpi">${S.days[today()]||0}</div></div></div><div class="tile full"><h4>Letzte 7 Tage</h4><div class="chart">`+[6,5,4,3,2,1,0].map(i=>{const t=Date.now()-i*DAY,n=S.days[today(t)]||0;return`<div class="col"><b>${n}</b><i style="height:${Math.max(2,Math.min(n,50)*1.8)}px"></i><span>${new Date(t).toLocaleDateString('de',{weekday:'short'})}</span></div>`}).join('')+`</div></div>`;
  }else if(view==='Liste'){
   h=`<div class="row"><input id="q" placeholder="Suchen" aria-label="Suchen"></div><p><small>Angezeigt werden höchstens 100 Treffer.</small></p><div id="list"></div>
   <h3>Begriffe hinzufügen</h3><p>Eine Zeile pro Begriff: <b>Englisch ; Deutsch ; Kategorie</b></p>
@@ -212,6 +229,7 @@ function render(){
   }
  }
  if(view==='Karten'||view==='Heute')h=bar()+h;
+ main.className=view==='Heute'?'home':'';
  main.innerHTML=h;
  if(view==='Liste')list('');
  if(view==='Schreiben'&&!msg)$('#ans')?.focus();
