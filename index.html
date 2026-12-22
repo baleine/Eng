@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Words – Englisch und Deutsch lernen</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff7ee;--card:#fff;--ink:#2d2a36;--mute:#716c7d;--line:#f1e3d3;--acc:#ff7a59;--acc2:#ffb347;--en:#2a6fdb;--de:#13806f;--sh:0 6px 20px #b9835a22}
+:root[data-theme=dark]{--bg:#16151c;--card:#24222e;--ink:#f4f1f8;--mute:#a8a2b6;--line:#363341;--acc:#ff8a6b;--acc2:#ffb86b;--en:#7fb2ff;--de:#5ad6c2;--sh:0 6px 20px #0006;color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){--bg:#16151c;--card:#24222e;--ink:#f4f1f8;--mute:#a8a2b6;--line:#363341;--acc:#ff8a6b;--acc2:#ffb86b;--en:#7fb2ff;--de:#5ad6c2;--sh:0 6px 20px #0006;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;transition:background .2s,color .2s}
+header,main{max-width:720px;margin:auto;padding:14px 16px}
+.top{display:flex;justify-content:space-between;align-items:center}
+h1{margin:0;font-size:2.1rem;font-weight:800;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:flex;gap:6px;overflow-x:auto;padding:5px;background:var(--card);border-radius:999px;box-shadow:var(--sh);margin:12px 0;scrollbar-width:none}
+nav button{background:transparent;border:0;box-shadow:none;white-space:nowrap}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+button,input,textarea,select{font:inherit;color:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:9px 16px;transition:transform .1s,box-shadow .15s}
+button{cursor:pointer;font-weight:700;box-shadow:var(--sh)}
+button:hover:not(:disabled){transform:translateY(-1px)}
+button:active:not(:disabled){transform:scale(.97)}
+button:disabled{opacity:.45;cursor:default}
+button.on{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#2a1710;border-color:transparent}
+button:focus-visible,input:focus,textarea:focus,select:focus{outline:3px solid var(--acc2);outline-offset:2px}
+input,textarea,select{border-radius:14px;flex:1;min-width:0}
+select{flex:none}
+textarea{width:100%;min-height:110px}
+button[data-a]{border-radius:16px;text-align:left}
+.flash{width:100%;min-height:280px;font-size:clamp(1.7rem,7vw,2.7rem);font-weight:800;border:0;border-bottom:8px solid currentColor;border-radius:28px;padding:28px;background:var(--card);box-shadow:var(--sh);overflow-wrap:anywhere}
+.en{color:var(--en)}.de{color:var(--de)}
+small{display:block;color:var(--mute);font-size:.9rem;font-weight:600}
+.item{display:grid;grid-template-columns:1fr 1fr auto auto;gap:8px;align-items:center;background:var(--card);padding:10px 14px;border-radius:16px;margin:8px 0;box-shadow:var(--sh)}
+.item button{padding:4px 10px;box-shadow:none}
+progress{width:100%;height:14px;accent-color:var(--acc)}
+h2,h3{margin:.8em 0 .4em}
+@media(max-width:480px){.item{grid-template-columns:1fr auto auto}.item span:nth-child(2){grid-column:1/-1;order:3}}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><h1>Words</h1><button id="theme" aria-label="Hell oder dunkel wechseln"></button></div>
+<nav id="nav"></nav>
+<div class="row"><button id="dir"></button><select id="cat" aria-label="Kategorie"></select></div>
+</header>
+<main id="main" aria-live="polite"></main>
+<script>
+(function(){const r=document.documentElement;let t=null;try{t=localStorage.getItem('theme')}catch(e){}
+const dark=()=>t?t==='dark':!!(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);
+const b=document.querySelector('#theme');
+const apply=()=>{r.dataset.theme=dark()?'dark':'light';if(b)b.textContent=dark()?'☀️ Hell':'🌙 Dunkel'};
+apply();if(b)b.onclick=()=>{t=dark()?'light':'dark';try{localStorage.setItem('theme',t)}catch(e){}apply()}})();
+const seed=`
+verben|to achieve|erreichen, schaffen|She achieved her goal last year.|Sie hat ihr Ziel letztes Jahr erreicht.|achieved
+verben|to afford|sich leisten|I can't afford a new car.|Ich kann mir kein neues Auto leisten.|afford
+verben|to arrange|vereinbaren, organisieren|We arranged a meeting for Monday.|Wir haben ein Treffen für Montag vereinbart.|arranged
+verben|to borrow|ausleihen|Can I borrow your pen?|Kann ich mir deinen Stift leihen?|borrow
+verben|to lend|verleihen|He lent me his bike.|Er hat mir sein Fahrrad geliehen.|lent
+verben|to complain|sich beschweren|They complained about the noise.|Sie haben sich über den Lärm beschwert.|complained
+verben|to cope with|zurechtkommen mit|She copes well with stress.|Sie kommt gut mit Stress zurecht.|copes
+verben|to decide|entscheiden|We decided to move to Berlin.|Wir haben beschlossen, nach Berlin zu ziehen.|decided
+verben|to depend on|abhängen von|It depends on the weather.|Es hängt vom Wetter ab.|depends
+verben|to deliver|liefern|The parcel was delivered this morning.|Das Paket wurde heute Morgen geliefert.|delivered
+verben|to improve|verbessern|My English has improved a lot.|Mein Englisch hat sich sehr verbessert.|improved
+verben|to manage|schaffen, leiten|I managed to finish on time.|Ich habe es geschafft, rechtzeitig fertig zu werden.|managed
+verben|to mention|erwähnen|He mentioned that he was leaving.|Er erwähnte, dass er gehen würde.|mentioned
+verben|to postpone|verschieben|The meeting was postponed until Friday.|Das Meeting wurde auf Freitag verschoben.|postponed
+verben|to prefer|bevorzugen|I prefer travelling by train.|Ich reise lieber mit dem Zug.|prefer
+verben|to realise|bemerken, erkennen|I realised I had forgotten my keys.|Ich merkte, dass ich meine Schlüssel vergessen hatte.|realised
+verben|to refuse|ablehnen, sich weigern|She refused to answer.|Sie weigerte sich zu antworten.|refused
+verben|to remind|erinnern|Please remind me to call him.|Erinnere mich bitte daran, ihn anzurufen.|remind
+verben|to suggest|vorschlagen|I suggest we leave early.|Ich schlage vor, dass wir früh aufbrechen.|suggest
+verben|to throw away|wegwerfen|Don't throw away the receipt.|Wirf den Kassenbon nicht weg.|throw away
+verben|to look forward to|sich freuen auf|I'm looking forward to the holidays.|Ich freue mich auf die Ferien.|looking forward to
+verben|to get used to|sich gewöhnen an|I'm getting used to the climate.|Ich gewöhne mich an das Klima.|getting used to
+verben|to run out of|ausgehen, nicht mehr haben|We ran out of milk.|Uns ist die Milch ausgegangen.|ran out of
+verben|to take part in|teilnehmen an|She took part in a competition.|Sie nahm an einem Wettbewerb teil.|took part in
+nomen|the neighbour|der Nachbar|My neighbour plays the drums.|Mein Nachbar spielt Schlagzeug.|neighbour
+nomen|the landlord|der Vermieter|The landlord raised the rent.|Der Vermieter hat die Miete erhöht.|landlord
+nomen|the rent|die Miete|The rent is due on the first.|Die Miete ist am Ersten fällig.|rent
+nomen|the luggage|das Gepäck|My luggage got lost.|Mein Gepäck ging verloren.|luggage
+nomen|the delay|die Verspätung|There was a delay of two hours.|Es gab zwei Stunden Verspätung.|delay
+nomen|the appointment|der Termin|I have a dentist appointment.|Ich habe einen Zahnarzttermin.|appointment
+nomen|the deadline|die Frist|The deadline is next Friday.|Die Frist ist nächsten Freitag.|deadline
+nomen|the invoice|die Rechnung|I haven't paid the invoice yet.|Ich habe die Rechnung noch nicht bezahlt.|invoice
+nomen|the advice|der Rat|Thanks for your advice.|Danke für deinen Rat.|advice
+nomen|the environment|die Umwelt|We must protect the environment.|Wir müssen die Umwelt schützen.|environment
+nomen|the shortage|der Mangel|There is a shortage of nurses.|Es herrscht ein Mangel an Pflegekräften.|shortage
+nomen|the experience|die Erfahrung|She has a lot of experience.|Sie hat viel Erfahrung.|experience
+nomen|the opportunity|die Gelegenheit|It's a great opportunity.|Das ist eine tolle Gelegenheit.|opportunity
+nomen|the knowledge|das Wissen|His knowledge of history is impressive.|Sein Geschichtswissen ist beeindruckend.|knowledge
+adj|reliable|zuverlässig|He is a very reliable colleague.|Er ist ein sehr zuverlässiger Kollege.|reliable
+adj|awkward|unangenehm, ungeschickt|There was an awkward silence.|Es entstand ein unangenehmes Schweigen.|awkward
+adj|reluctant|widerwillig|She was reluctant to help.|Sie war nur widerwillig bereit zu helfen.|reluctant
+adj|convenient|praktisch, günstig|The hotel is in a convenient location.|Das Hotel liegt günstig.|convenient
+adj|available|verfügbar|Is this room available?|Ist dieses Zimmer verfügbar?|available
+adj|familiar|vertraut, bekannt|Her face looks familiar.|Ihr Gesicht kommt mir bekannt vor.|familiar
+adj|efficient|effizient|The service was very efficient.|Der Service war sehr effizient.|efficient
+adj|severe|schwer, heftig|The storm caused severe damage.|Der Sturm richtete schwere Schäden an.|severe
+adj|tiny|winzig|The room was tiny.|Das Zimmer war winzig.|tiny
+adj|brilliant|großartig|That's a brilliant idea.|Das ist eine großartige Idee.|brilliant
+adj|exhausted|erschöpft|I'm exhausted after the trip.|Ich bin nach der Reise erschöpft.|exhausted
+adj|generous|großzügig|He was very generous with his time.|Er war mit seiner Zeit sehr großzügig.|generous
+redewendungen|by the way|übrigens|By the way, have you seen Anna?|Übrigens, hast du Anna gesehen?|By the way
+redewendungen|as soon as|sobald|Call me as soon as you arrive.|Ruf mich an, sobald du ankommst.|as soon as
+redewendungen|in the end|am Ende|In the end, we stayed home.|Am Ende blieben wir zu Hause.|In the end
+redewendungen|on purpose|absichtlich|I didn't do it on purpose.|Ich habe es nicht absichtlich getan.|on purpose
+redewendungen|at least|wenigstens|At least call me tomorrow.|Ruf mich wenigstens morgen an.|At least
+redewendungen|sooner or later|früher oder später|Sooner or later, he'll find out.|Früher oder später wird er es herausfinden.|Sooner or later
+redewendungen|no matter what|egal was|I'll support you no matter what.|Ich unterstütze dich, egal was passiert.|no matter what
+redewendungen|to be worth it|sich lohnen|It's worth visiting Edinburgh.|Es lohnt sich, Edinburgh zu besuchen.|worth
+redewendungen|to make sense|Sinn ergeben|That doesn't make sense.|Das ergibt keinen Sinn.|make sense
+essen|the starter|die Vorspeise|I'll have the soup as a starter.|Als Vorspeise nehme ich die Suppe.|starter
+essen|the bill|die Rechnung (Restaurant)|Could we have the bill, please?|Könnten wir bitte die Rechnung haben?|bill
+essen|the leftovers|die Reste|We ate the leftovers for lunch.|Wir aßen die Reste zum Mittagessen.|leftovers
+reise|the boarding pass|die Bordkarte|I lost my boarding pass.|Ich habe meine Bordkarte verloren.|boarding pass
+reise|the platform|der Bahnsteig|The train leaves from platform four.|Der Zug fährt von Gleis vier ab.|platform
+reise|the connection|der Anschluss|I missed my connection in London.|Ich habe meinen Anschluss in London verpasst.|connection
+arbeit|the resignation|die Kündigung (durch Arbeitnehmer)|She handed in her resignation.|Sie hat ihre Kündigung eingereicht.|resignation
+arbeit|the salary|das Gehalt|The salary is paid monthly.|Das Gehalt wird monatlich gezahlt.|salary
+arbeit|to apply for|sich bewerben um|I applied for a job in Dublin.|Ich habe mich auf eine Stelle in Dublin beworben.|applied for
+gesundheit|the headache|die Kopfschmerzen|I've had a headache all day.|Ich habe den ganzen Tag Kopfschmerzen.|headache
+gesundheit|the prescription|das Rezept|The doctor gave me a prescription.|Der Arzt gab mir ein Rezept.|prescription
+`.trim().split('\n').map(l=>{const[cat,en,de,ex,exde,form]=l.split('|');return{cat,en,de,ex,exde,form}});
+const KEY='words-en-v1',DAY=864e5,GAPS=[0,1,3,7,16,35];
+const $=s=>document.querySelector(s),main=$('#main');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const today=(t=Date.now())=>new Date(t).toLocaleDateString('sv');
+let S={words:[],days:{},rev:false,removed:[]};
+try{S={...S,...JSON.parse(localStorage.getItem(KEY))}}catch(e){}
+let view='Heute',cat='',cur=null,open=false,msg='';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){alert('Speichern nicht möglich. Bitte exportiere deine Liste.')}};
+function add(list){let n=0;const key=w=>(w.en+'|'+w.de).toLowerCase(),have=new Set(S.words.map(key));
+ for(const w of list){const en=String(w.en||'').trim(),de=String(w.de||'').trim();
+  if(!en||!de||have.has(key({en,de})))continue;have.add(key({en,de}));
+  S.words.push({en,de,cat:String(w.cat||'eigene').trim(),ex:w.ex||'',exde:w.exde||'',form:w.form||'',box:+w.box||0,due:+w.due||0,last:w.last});n++}
+ return n}
+const parse=t=>t.split('\n').map(l=>{const [en,de,cat]=l.split(/\t|;| [-–—=] /);return{en,de,cat}});
+if(add(seed.filter(w=>!S.removed.includes(w.en+'|'+w.de))))save();
+const pool=()=>S.words.filter(w=>!cat||w.cat===cat);
+const NEW=20;
+const due=()=>{const p=pool(),left=cat?p.length:Math.max(0,NEW-((S.fresh||{})[today()]||0));return[...p.filter(w=>w.due&&w.due<=Date.now()),...p.filter(w=>!w.due).slice(0,left)]};
+const sides=w=>S.rev?[w.de,w.en,'de','en']:[w.en,w.de,'en','de'];
+const shuffle=a=>a.map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+let voices=[];
+const loadV=()=>{try{voices=speechSynthesis.getVoices()}catch(e){}};
+if(window.speechSynthesis){loadV();speechSynthesis.onvoiceschanged=loadV}
+function bestVoice(lang){const p=lang.slice(0,2).toLowerCase();let best=null,top=-1;
+ for(const v of voices){if(v.lang.slice(0,2).toLowerCase()!==p)continue;
+  const s=(/natural|neural|online|premium|enhanced|siri/i.test(v.name)?4:0)+(/google/i.test(v.name)?2:0)+(v.lang.replace('_','-').toLowerCase()===lang.toLowerCase()?1:0);
+  if(s>top){top=s;best=v}}
+ return best}
+function say(t,l){if(!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(t);u.lang=l==='en'?'en-GB':'de-DE';const bv=bestVoice(u.lang);if(bv)u.voice=bv;u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}
+let flt='due';
+const lastOf=w=>w.last!==undefined?w.last:!w.due?-1:w.box===0?0:w.box>=2?2:1;
+const bar=()=>`<div class="row">`+[['due','Fällige',due().length],['0','Nochmal',pool().filter(w=>lastOf(w)===0).length],['1','Schwer',pool().filter(w=>lastOf(w)===1).length],['2','Gewusst',pool().filter(w=>lastOf(w)===2).length]].map(([k,t,n])=>`<button data-f="${k}" class="${view==='Karten'&&flt===k?'on':''}">${t} (${n})</button>`).join('')+`</div>`;
+function rate(w,g){ w.last=g; // Leitner-System: 0 = falsch, 1 = schwer, 2 = gewusst
+ if(!w.due){S.fresh=S.fresh||{};S.fresh[today()]=(S.fresh[today()]||0)+1}
+ w.box=g===0?0:g===1?Math.max(1,w.box):Math.min(5,w.box+1);
+ w.due=g===0?Date.now():Date.now()+GAPS[w.box]*DAY;
+ S.days[today()]=(S.days[today()]||0)+1;save()}
+function streak(){let n=0,t=Date.now();if(!S.days[today(t)])t-=DAY;while(S.days[today(t)]){n++;t-=DAY}return n}
+let back=[],fwd=[];
+function prev(){if(!back.length)return;if(cur)fwd.push(cur);cur=back.pop();open=false;render()}
+function next(){
+ if(view==='Karten'){if(cur)back.push(cur);if(fwd.length){cur=fwd.pop();open=false;render();return}}const l=view==='Karten'?(flt==='due'?due():pool().filter(w=>String(lastOf(w))===flt)):pool();const o=l.filter(w=>w!==cur&&(view!=='Lücke'||gap(w)));cur=shuffle(o.length?o:l.filter(w=>view!=='Lücke'||gap(w)))[0]||null;open=false;msg='';render()}
+function go(v){view=v;cur=null;back=[];fwd=[];['Karten','Quiz','Schreiben','Lücke'].includes(v)?next():render()}
+const gap=w=>{const i=w.form?w.ex.toLowerCase().indexOf(w.form.toLowerCase()):-1;return i<0?'':w.ex.slice(0,i)+'_____'+w.ex.slice(i+w.form.length)};
+const example=w=>w.ex?`<p><span class="en">${esc(w.ex)}</span><small>${esc(w.exde)}</small></p>`:'';
+const speakBtn=(t,l)=>`<button data-say="${esc(t)}" data-l="${l}">Anhören</button>`;
+function render(){
+ $('#nav').innerHTML=['Heute','Karten','Quiz','Schreiben','Lücke','Liste'].map(v=>`<button data-go="${v}" class="${v===view?'on':''}">${v}</button>`).join('');
+ $('#dir').textContent=S.rev?'Deutsch → Englisch':'Englisch → Deutsch';
+ $('#cat').innerHTML='<option value="">Alle Kategorien</option>'+[...new Set(S.words.map(w=>w.cat))].map(c=>`<option ${c===cat?'selected':''}>${esc(c)}</option>`).join('');
+ const p=pool();let h='';
+ if(view==='Heute'){
+  const known=p.filter(w=>w.box>=3).length;
+  h=`<h2>${due().length} Karten sind fällig</h2><p>Ohne Kategorieauswahl kommen pro Tag höchstens 20 neue dazu.</p><button class="on" data-go="Karten">Jetzt lernen</button>
+  <p>${known} von ${p.length} sicher gelernt</p><progress max="${p.length||1}" value="${known}"></progress>
+  <p>Lerntage in Folge: ${streak()}<br>Antworten heute: ${S.days[today()]||0}</p>
+  <h3>Letzte 7 Tage</h3>`+[6,5,4,3,2,1,0].map(i=>{const t=Date.now()-i*DAY,n=S.days[today(t)]||0;return`<div class="row"><span style="width:2.5em">${new Date(t).toLocaleDateString('de',{weekday:'short'})}</span><progress style="flex:1;width:auto" max="50" value="${n}"></progress><span>${n}</span></div>`}).join('');
+ }else if(view==='Liste'){
+  h=`<div class="row"><input id="q" placeholder="Suchen" aria-label="Suchen"></div><p><small>Angezeigt werden höchstens 100 Treffer.</small></p><div id="list"></div>
+  <h3>Begriffe hinzufügen</h3><p>Eine Zeile pro Begriff: <b>Englisch ; Deutsch ; Kategorie</b></p>
+  <textarea id="bulk" aria-label="Neue Begriffe" placeholder="the dog ; der Hund ; tiere"></textarea>
+  <div class="row"><button class="on" id="addBtn">Hinzufügen</button><button id="exp">Exportieren</button><label>Datei importieren <input type="file" id="file" accept=".csv,.txt,.json"></label></div><p>${esc(msg)}</p>`;
+ }else if(!cur){
+  h=`<h2>${view==='Karten'?(flt==='due'?'Für jetzt ist alles gelernt':'Keine Karten in dieser Auswahl'):view==='Lücke'&&pool().length?'Noch keine Beispielsätze in dieser Kategorie':'Keine Begriffe vorhanden'}</h2>${view==='Karten'&&back.length?'<button id="pv">← Zurück</button>':''}<p>Wähle eine andere Kategorie, übe im Quiz oder füge in der Liste neue Begriffe hinzu.</p>`;
+ }else{
+  const [q,a,ql,al]=sides(cur);
+  if(view==='Karten')h=`<button class="flash ${open?al:ql}" id="flip">${esc(open?a:q)}<small>${open?'Wie gut wusstest du es?':'Antippen oder Leertaste zum Umdrehen'}</small></button><div class="row">${speakBtn(open?a:q,open?al:ql)}${open?'<button data-g="0">1 Nochmal</button><button data-g="1">2 Schwer</button><button data-g="2">3 Gewusst</button>':''}</div>${open?example(cur):''}<div class="row"><button id="pv" ${back.length?'':'disabled'}>← Zurück</button><button id="nx">Weiter →</button></div>`;
+  else{
+   h=view==='Lücke'?`<h2 class="en">${esc(gap(cur))}</h2><p>${esc(cur.exde)}</p>`:`<h2 class="${ql}">${esc(q)}</h2>${speakBtn(q,ql)}`;
+   if(view==='Quiz'){
+    if(!cur.opts||cur.dir!==S.rev){const others=shuffle([...new Set(S.words.filter(w=>w.cat===cur.cat).map(w=>sides(w)[1]).filter(x=>x!==a))]).slice(0,3);Object.defineProperties(cur,{opts:{value:shuffle([a,...others]),writable:true,configurable:true},dir:{value:S.rev,writable:true,configurable:true}})}
+    h+=cur.opts.map(o=>`<div class="row"><button style="flex:1" data-a="${esc(o)}" ${msg?'disabled':''}>${esc(o)}</button></div>`).join('');
+   }else h+=`<div class="row"><input id="ans" aria-label="Antwort" placeholder="${view==='Lücke'?'Fehlendes Wort':'Übersetzung eintippen'}" autocomplete="off" ${msg?'disabled':''}><button id="check" ${msg?'disabled':''}>Prüfen</button></div>`;
+   h+=msg?`<p><b>${esc(msg)}</b></p>${example(cur)}${speakBtn(cur.ex||cur.en,'en')} <button class="on" id="nx">Weiter</button>`:'';
+  }
+ }
+ if(view==='Karten'||view==='Heute')h=bar()+h;
+ main.innerHTML=h;
+ if(view==='Liste')list('');
+ if(view==='Schreiben'&&!msg)$('#ans')?.focus();
+}
+function list(q){q=q.toLowerCase();$('#list').innerHTML=pool().filter(w=>(w.en+' '+w.de).toLowerCase().includes(q)).slice(0,100).map(w=>`<div class="item"><span class="en">${esc(w.en)}</span><span class="de">${esc(w.de)}<small>${esc(w.cat)}, Stufe ${w.box}/5</small></span><button data-say="${esc(w.en)}" data-l="en" aria-label="Anhören">🔊</button><button data-del="${S.words.indexOf(w)}" aria-label="Löschen">✕</button></div>`).join('')}
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f¿?¡!.,'’]/g,'').trim();
+function answer(x){const a=view==='Lücke'?cur.form:sides(cur)[1];
+ const bare=s=>norm(s).replace(/^(the|a|an|to|der|die|das) /,'');
+ const ok=view==='Quiz'?x===a:[a,...a.split(/[,\/;]/)].some(v=>bare(v)===bare(x));
+ rate(cur,ok?2:0);msg=ok?'Richtig: '+a:'Nicht ganz. Richtig ist: '+a;render()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.go)go(d.go);
+ else if(d.f){flt=d.f;go('Karten')}
+ else if(d.say)say(d.say,d.l);
+ else if(b.id==='flip'){open=!open;render()}
+ else if(d.g){rate(cur,+d.g);next()}
+ else if(d.a!==undefined)answer(d.a);
+ else if(b.id==='check')answer($('#ans').value);
+ else if(b.id==='nx')next();
+ else if(b.id==='pv')prev();
+ else if(b.id==='dir'){S.rev=!S.rev;save();go(view)}
+ else if(d.del){if(confirm('Begriff löschen?')){const [w]=S.words.splice(+d.del,1);S.removed.push(w.en+'|'+w.de);save();render()}}
+ else if(b.id==='addBtn'){msg=add(parse($('#bulk').value))+' Begriffe hinzugefügt';save();render()}
+ else if(b.id==='exp'){const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([JSON.stringify(S.words,null,1)],{type:'application/json'}));l.download='words.json';l.click()}
+});
+document.addEventListener('input',e=>{if(e.target.id==='q')list(e.target.value)});
+document.addEventListener('change',async e=>{
+ if(e.target.id==='cat'){cat=e.target.value;go(view)}
+ if(e.target.id==='file'&&e.target.files[0]){const f=e.target.files[0];try{const t=await f.text();msg=add(f.name.endsWith('.json')?JSON.parse(t):parse(t))+' Begriffe importiert';save()}catch(x){msg='Datei nicht lesbar. Nutze CSV mit Semikolon oder exportiertes JSON.'}render()}
+});
+document.addEventListener('keydown',e=>{
+ if(e.target.id==='ans'&&e.key==='Enter')answer(e.target.value);
+ if(view!=='Karten'||e.target.matches('input,textarea,select'))return;
+ if(e.key==='ArrowRight'){e.preventDefault();if(cur)next();return}
+ if(e.key==='ArrowLeft'){e.preventDefault();prev();return}
+ if(!cur)return;
+ if(e.code==='Space'){e.preventDefault();open=!open;render()}
+ else if(open&&['1','2','3'].includes(e.key)){rate(cur,e.key-1);next()}
+});
+render();
+// Optionale words-en.json im Repository erweitert den Wortschatz
+fetch('words-en.json').then(r=>r.ok?r.json():[]).then(l=>{if(add(l.filter(w=>!S.removed.includes(w.en+'|'+w.de)))){save();render()}}).catch(()=>{});
+</script>
+</body>
+</html>
